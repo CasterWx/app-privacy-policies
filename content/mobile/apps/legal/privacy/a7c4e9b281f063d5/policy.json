@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "slug": "purrtouch",
-  "effectiveDate": "2026-11-26",
+  "effectiveDate": "2026-11-29",
   "developer": "Wang xiaohu",
   "supportUrl": "https://ai-topic.cn",
   "defaultLanguage": "zh-Hans",
@@ -13,21 +13,22 @@
       "dateLabel": "生效与更新日期",
       "developerLabel": "开发者",
       "supportLabel": "技术支持与隐私联系",
-      "intro": "本政策适用于 Wang xiaohu 提供的 iOS / iPadOS 应用「摸了个猫」（英文名 PurrTouch）（含桌面与锁屏小组件扩展 PurrTouchWidgets）。本政策如实说明应用如何处理本地偏好与陪伴手账数据、如何使用设备陀螺仪与音频能力、如何执行版本更新检测，以及你如何管理自己的本地数据。",
-      "summary": "无需注册账号，核心体验 100% 本地离线运行。不请求相机、相册、定位、麦克风或通讯录权限；所有猫咪昵称、陪伴手账与偏好仅保存在你的设备本地及私有小组件共享组，开发者不运营用户数据服务器，不含任何广告或跨应用追踪。",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS / iPadOS 应用「摸了个猫」（英文名 PurrTouch）（含桌面、锁屏小组件与灵动岛实时活动扩展 PurrTouchWidgets）。本政策如实说明应用如何处理本地偏好、陪伴手账与心境记录，如何使用陀螺仪、音频与可选的仅写入相册保存权限，以及你如何管理本地数据。",
+      "summary": "无需注册账号，核心体验 100% 本地离线运行。不请求相机、定位、麦克风或通讯录权限；仅在你主动点击保存「晒猫名片」时申请仅写入相册权限（不读取已有照片）。所有猫咪昵称、心境手账与偏好仅保存在设备本地，开发者不运营用户数据服务器，零广告、零跨应用追踪。",
       "sections": [
         {
-          "title": "1. 本地偏好与陪伴手账数据",
+          "title": "1. 本地偏好、陪伴手账与灵动岛状态",
           "paragraphs": [
-            "为记住你的使用习惯与陪伴记录，PurrTouch 仅在你的设备本地（UserDefaults）保存所选猫咪品种、画风、视角、光影氛围、体格比例、感官与助眠设置，以及你主动输入的猫咪昵称、每日/累计抚摸与呼噜时长、抚摸距离、部位偏好与已解锁的亲密瞬间。",
-            "当你添加桌面或锁屏小组件时，应用会通过苹果私有 App Group 容器（group.com.xiaohuwang.purrtouch）在主应用与 PurrTouchWidgets 扩展之间同步轻量快照（当前猫咪、昵称、亲密阶段、性格标签、今日相伴时长与近 7 天节律），所有数据严格停留在你的设备内，不上传至任何服务器。"
+            "为记住你的使用习惯与陪伴记录，PurrTouch 仅在你的设备本地（UserDefaults）保存所选猫咪品种、画风、视角、光影氛围、体格比例、触感与助眠声景设置，以及你主动输入的猫咪昵称、今日心境标签与一句话笔记、每日/累计抚摸与呼噜时长、抚摸距离、部位偏好与已解锁的亲密瞬间。",
+            "当你添加桌面/锁屏小组件或开启助眠灵动岛（ActivityKit 实时活动）时，应用仅在设备本地与私有 App Group 容器（group.com.xiaohuwang.purrtouch）中同步轻量状态快照（当前猫咪、昵称、亲密阶段、倒计时进度等），不依赖远程推送服务器，所有数据严格停留在你的设备内。"
           ]
         },
         {
-          "title": "2. 设备运动传感器、音频与触觉反馈",
+          "title": "2. 设备运动传感器、音频、触觉与晒猫名片保存",
           "paragraphs": [
             "当你切换至「3D 绒毛」画风时，应用会实时读取设备的 CoreMotion 重力/倾角姿态数据，仅用于在屏幕上呈现柔和的视角微视差效果。姿态数据全程在内存中瞬时计算，绝不记录、存储或发送至设备之外。",
-            "应用使用 AVAudioEngine 与 Core Haptics 在设备本地播放内置公有领域猫咪录音、合成窗外环境音并驱动 Taptic Engine 触觉反馈。当你启用助眠定时器时，应用通过系统后台音频能力在锁屏期间持续播放呼噜声与环境音并在最后 60 秒平滑淡出。本应用不请求麦克风权限，不会录制任何声音。"
+            "应用使用 AVAudioEngine 与 Core Haptics 在设备本地播放内置公有领域猫咪录音、合成窗外白噪音并驱动 Taptic Engine 触觉反馈。当你启用助眠定时器时，应用通过系统后台音频能力在锁屏期间持续播放呼噜声与环境音并在最后 60 秒平滑淡出。本应用不请求麦克风权限，不会录制任何声音。",
+            "在「晒猫名片」工坊中，名片渲染与可选商店二维码均 100% 在设备本地生成。仅当你主动点击「保存相册」时，应用会向 iOS 请求仅写入相册权限（NSPhotoLibraryAddUsageDescription）以保存当前生成的图片；应用绝不读取、浏览或上传你相册中的任何现有照片。"
           ]
         },
         {
@@ -47,7 +48,7 @@
         {
           "title": "5. 数据保存、删除与联系",
           "paragraphs": [
-            "你的所有偏好设置、猫咪昵称、陪伴手账与小组件快照均仅保存在你的设备本地存储中。你可随时从系统卸载 PurrTouch 以彻底清除全部本地数据；开发者没有服务器端备份，无法访问、恢复或远程删除你的本地数据。",
+            "你的所有偏好设置、猫咪昵称、心境笔记、陪伴手账与小组件快照均仅保存在你的设备本地存储中。你可随时从系统卸载 PurrTouch 以彻底清除全部本地数据；开发者没有服务器端备份，无法访问、恢复或远程删除你的本地数据。",
             "如对本隐私政策有任何疑问或建议，请通过技术支持网址 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明涉及「摸了个猫（PurrTouch）」。请勿在咨询中发送敏感个人凭据。"
           ]
         }
@@ -60,21 +61,22 @@
       "dateLabel": "Effective and updated",
       "developerLabel": "Developer",
       "supportLabel": "Support and privacy contact",
-      "intro": "This policy applies to PurrTouch (including its Home Screen and Lock Screen widget extension, PurrTouchWidgets), an iOS and iPadOS app provided by Wang xiaohu. It explains how local preferences and Companion Journal records are stored, how on-device motion sensors and audio are used, how version checks work, and how you control your data.",
-      "summary": "No account required; core petting and sleep features run 100% locally on your device. PurrTouch never requests Camera, Photos, Location, Microphone, or Contacts permissions. All nicknames, Companion Journal stats, and settings stay solely on your device with zero ads, zero analytics SDKs, and zero cross-app tracking.",
+      "intro": "This policy applies to PurrTouch (including its Home Screen/Lock Screen widgets and Dynamic Island Live Activities extension, PurrTouchWidgets), an iOS and iPadOS app provided by Wang xiaohu. It explains how local preferences and Companion Journal records are stored, how on-device sensors, audio, and optional write-only Photo Library saving work, and how you control your data.",
+      "summary": "No account required; core petting and sleep features run 100% locally on your device. PurrTouch never requests Camera, Location, Microphone, or Contacts permissions, and only requests write-only Photo Library add permission when you tap Save Photo on a Cat Share Card (never reading existing photos). All journal notes and settings stay solely on your device with zero ads and zero cross-app tracking.",
       "sections": [
         {
-          "title": "1. Local preferences and Companion Journal",
+          "title": "1. Local preferences, Companion Journal, and Live Activities",
           "paragraphs": [
-            "To remember your favorite setup and quiet companion history, PurrTouch stores your selected cat breed, visual style, viewpoint, ambience theme, body proportions, sensory and sleep settings, custom cat nicknames, daily and cumulative petting/purring durations, stroke distance, zone preferences, and unlocked milestones locally in on-device UserDefaults.",
-            "When you add Home Screen or Lock Screen widgets, the app shares a lightweight summary snapshot (selected breed, custom nickname, bond stage, personality tag, today’s calm duration, and 7-day rhythm) exclusively between PurrTouch and PurrTouchWidgets through Apple’s private App Group container (group.com.xiaohuwang.purrtouch). None of this data leaves your device."
+            "To remember your favorite setup and quiet companion history, PurrTouch stores your selected cat breed, visual style, viewpoint, ambience theme, body proportions, haptics and sleep soundscape settings, custom cat nicknames, optional Today’s Mood tags and short notes, daily and cumulative petting/purring durations, stroke distance, zone preferences, and unlocked milestones locally in on-device UserDefaults.",
+            "When you add Home Screen or Lock Screen widgets or start a Sleep Purr Live Activity (ActivityKit) on the Dynamic Island and Lock Screen, lightweight state summaries stay strictly on-device within Apple’s private App Group container (group.com.xiaohuwang.purrtouch) with no remote push server."
           ]
         },
         {
-          "title": "2. Device motion sensor, audio, and haptics",
+          "title": "2. Device motion sensor, audio, haptics, and saving share cards",
           "paragraphs": [
             "When you choose the 3D Plush visual style, PurrTouch reads real-time CoreMotion gravity and tilt orientation strictly on-device to render subtle parallax depth. Motion values are processed transiently in memory and are never recorded, stored, or transmitted.",
-            "PurrTouch uses AVAudioEngine and Core Haptics locally to play bundled public-domain feline audio samples, synthesize window soundscapes, and drive tactile feedback. When the Sleep Fade-Out Timer is active, background audio playback is used solely to keep purrs and ambient soundscapes playing smoothly while locked until fade-out completes. The app never requests microphone permission and never records audio."
+            "PurrTouch uses AVAudioEngine and Core Haptics locally to play bundled public-domain feline audio samples, synthesize window soundscapes, and drive tactile feedback. When the Sleep Fade-Out Timer is active, background audio playback is used solely to keep purrs and ambient soundscapes playing smoothly while locked until fade-out completes. The app never requests microphone permission and never records audio.",
+            "In the Cat Share Card Studio, card rendering and the optional App Store QR code are generated 100% locally on-device. Only when you tap Save Photo does PurrTouch request write-only Photo Library add permission (NSPhotoLibraryAddUsageDescription) to save the exported card image; the app never reads, scans, or uploads your existing photos."
           ]
         },
         {
@@ -94,7 +96,7 @@
         {
           "title": "5. Retention, deletion, and contact",
           "paragraphs": [
-            "All preferences, custom cat names, Companion Journal entries, and widget snapshots remain solely on your device. Uninstalling PurrTouch from iOS or iPadOS removes all local app data permanently. The developer maintains no server-side copies and cannot remotely access or recover local data.",
+            "All preferences, custom cat names, mood notes, Companion Journal entries, and widget snapshots remain solely on your device. Uninstalling PurrTouch from iOS or iPadOS removes all local app data permanently. The developer maintains no server-side copies and cannot remotely access or recover local data.",
             "For privacy questions or support requests, contact Wang xiaohu via https://ai-topic.cn and reference PurrTouch. Please do not include sensitive personal credentials in support inquiries."
           ]
         }
@@ -107,21 +109,22 @@
       "dateLabel": "生效與更新日期",
       "developerLabel": "開發者",
       "supportLabel": "技術支援與隱私聯絡",
-      "intro": "本政策適用於 Wang xiaohu 提供的 iOS / iPadOS 應用程式「摸了個貓」（PurrTouch）（含桌面與鎖定畫面小工具延伸功能 PurrTouchWidgets）。本政策說明應用程式如何於本機保存偏好設定與陪伴手帳、如何使用裝置動作感測器與音訊能力、如何檢查版本更新，以及你如何管理本機資料。",
-      "summary": "無須註冊帳號，核心體驗 100% 於裝置本機離線運作。不要求相機、相簿、定位、麥克風或聯絡人權限；所有貓咪暱稱、陪伴手帳與偏好皆僅存於你的裝置本機及私有小工具共享群組，開發者不營運資料伺服器，亦不含任何廣告或跨 App 追蹤。",
+      "intro": "本政策適用於 Wang xiaohu 提供的 iOS / iPadOS 應用程式「摸了個貓」（PurrTouch）（含桌面、鎖定畫面小工具與動態島即時動態延伸功能 PurrTouchWidgets）。本政策如實說明應用程式如何於本機保存偏好設定與陪伴手帳、如何使用動作感測器、音訊與選用的僅寫入相簿儲存權限，以及你如何管理本機資料。",
+      "summary": "無須註冊帳號，核心體驗 100% 於裝置本機離線運作。不要求相機、定位、麥克風或聯絡人權限；僅在你主動點擊儲存「曬貓名片」時申請僅寫入相簿權限（絕不讀取既有照片）。所有貓咪暱稱、心境筆記與陪伴手帳皆僅存於裝置本機，開發者不營運資料伺服器，零廣告、零跨 App 追蹤。",
       "sections": [
         {
-          "title": "1. 本機偏好與陪伴手帳資料",
+          "title": "1. 本機偏好、陪伴手帳與動態島狀態",
           "paragraphs": [
-            "為記住你的習慣與陪伴紀錄，PurrTouch 僅於裝置本機（UserDefaults）保存所選貓咪品種、畫風、視角、光影氛圍、體格比例、感官與助眠設定，以及你自行輸入的貓咪暱稱、每日與累計撫摸／呼嚕時長、撫摸距離、部位偏好與已解鎖的親密瞬間。",
-            "當你加入桌面或鎖定畫面小工具時，應用程式透過 Apple 私有 App Group 容器（group.com.xiaohuwang.purrtouch）在主程式與 PurrTouchWidgets 之間同步輕量摘要快照，所有資料皆嚴格留存在你的裝置內，絕不上傳至任何伺服器。"
+            "為記住你的習慣與陪伴紀錄，PurrTouch 僅於裝置本機（UserDefaults）保存所選貓咪品種、畫風、視角、光影氛圍、體格比例、觸感與助眠聲景設定，以及你自行輸入的貓咪暱稱、今日心境標籤與短筆記、每日與累計撫摸／呼嚕時長、撫摸距離、部位偏好與已解鎖的親密瞬間。",
+            "當你加入桌面／鎖定畫面小工具或啟用助眠動態島（ActivityKit 即時動態）時，應用程式僅於本機與 Apple 私有 App Group 容器（group.com.xiaohuwang.purrtouch）同步輕量狀態快照，不依賴遠端推播伺服器，所有資料皆嚴格留存在你的裝置內。"
           ]
         },
         {
-          "title": "2. 裝置動作感測器、音訊與觸覺回饋",
+          "title": "2. 動作感測器、音訊、觸覺回饋與名片儲存",
           "paragraphs": [
             "切換至「3D 絨毛」畫風時，應用程式僅於本機即時讀取 CoreMotion 重力與傾角資料以呈現柔和視差，數據於記憶體內即時計算，絕不記錄、儲存或傳出裝置。",
-            "應用程式使用 AVAudioEngine 與 Core Haptics 於本機播放內建公有領域貓咪錄音與即時合成窗外環境音，並於開啟助眠定時器時透過系統背景音訊於鎖定畫面平緩淡出。本應用程式不要求麥克風權限，絕不錄製任何聲音。"
+            "應用程式使用 AVAudioEngine 與 Core Haptics 於本機播放內建公有領域貓咪錄音與即時合成窗外環境音，並於開啟助眠定時器時透過系統背景音訊於鎖定畫面平緩淡出。本應用程式不要求麥克風權限，絕不錄製任何聲音。",
+            "「曬貓名片」的圖片排版與選用商店二維碼皆 100% 於本機產生。僅在你主動點擊「儲存相簿」時，系統會請求僅寫入相簿權限（NSPhotoLibraryAddUsageDescription）以儲存該張名片圖片；應用程式絕不讀取或上傳你相簿中的任何現有照片。"
           ]
         },
         {
@@ -141,7 +144,7 @@
         {
           "title": "5. 資料保存、刪除與聯絡",
           "paragraphs": [
-            "所有偏好、貓咪暱稱、陪伴手帳與小工具快照皆僅保存於你的裝置本機。卸載 PurrTouch 即可徹底移除全部本機資料；開發者沒有伺服器端備份，無法遠端存取或復原你的資料。",
+            "所有偏好、貓咪暱稱、心境筆記、陪伴手帳與小工具快照皆僅保存於你的裝置本機。卸載 PurrTouch 即可徹底移除全部本機資料；開發者沒有伺服器端備份，無法遠端存取或復原你的資料。",
             "如有任何隱私問題，請透過技術支援網址 https://ai-topic.cn 聯絡開發者 Wang xiaohu，並註明「摸了個貓（PurrTouch）」。"
           ]
         }
@@ -154,21 +157,22 @@
       "dateLabel": "発効・更新日",
       "developerLabel": "開発者",
       "supportLabel": "サポートおよびプライバシーに関するお問い合わせ",
-      "intro": "本ポリシーは、Wang xiaohu が提供する iOS / iPadOS アプリ「もふ猫なで（PurrTouch）」（ホーム画面・ロック画面ウィジェット拡張機能 PurrTouchWidgets を含む）に適用されます。本アプリにおけるローカル設定やなかよし手帳の保存方法、モーションセンサーとオーディオの利用、バージョン確認の仕組み、およびお客様によるデータ管理方法について説明します。",
-      "summary": "アカウント登録は不要で、主要な猫なで・安眠体験は 100% 端末内オフラインで動作します。カメラ・写真・位置情報・マイク・連絡先の権限は一切要求しません。猫の名前、なかよし手帳の記録、設定はすべて端末内およびプライベートなウィジェット共有グループのみに保存され、広告やクロスアプリ追跡は一切ありません。",
+      "intro": "本ポリシーは、Wang xiaohu が提供する iOS / iPadOS アプリ「もふ猫なで（PurrTouch）」（ホーム・ロック画面ウィジェットおよび Dynamic Island ライブアクティビティ拡張機能 PurrTouchWidgets を含む）に適用されます。ローカル設定やなかよし手帳の保存方法、センサー・オーディオ・任意の書き込み専用写真保存権限の利用、およびお客様によるデータ管理方法について説明します。",
+      "summary": "アカウント登録は不要で、主要な猫なで・安眠体験は 100% 端末内オフラインで動作します。カメラ・位置情報・マイク・連絡先の権限は要求せず、愛猫カードを「写真に保存」する際のみ書き込み専用の写真追加権限を申請します（既存写真の閲覧は一切行いません）。すべての記録は端末内のみに保存され、広告や追跡は一切ありません。",
       "sections": [
         {
-          "title": "1. ローカル設定となかよし手帳データ",
+          "title": "1. ローカル設定・なかよし手帳・ライブアクティビティ",
           "paragraphs": [
-            "お好みの設定やリラックスの記録を保持するため、本アプリは選択した猫種、画風、視点、窓辺の光、体格比率、触覚・安眠設定、お客様が入力した猫の名前、日別・累計のなで時間やゴロゴロ時間、なで総距離、お気に入りの部位、達成した思い出を端末ローカル（UserDefaults）のみに保存します。",
-            "ホーム画面またはロック画面にウィジェットを追加すると、Apple のプライベート App Group コンテナ（group.com.xiaohuwang.purrtouch）を通じて、本体アプリと PurrTouchWidgets 間で軽量なサマリースナップショットのみを共有します。これらのデータが端末外へ送信されることはありません。"
+            "お好みの設定やリラックスの記録を保持するため、本アプリは選択した猫種、画風、視点、窓辺の光、体格比率、触覚・環境音・安眠設定、お客様が入力した猫の名前、きょうの気分タグとひとことメモ、日別・累計のなで時間やゴロゴロ時間、なで総距離、お気に入りの部位、達成した思い出を端末ローカル（UserDefaults）のみに保存します。",
+            "ホーム／ロック画面ウィジェットや Dynamic Island のおやすみライブアクティビティ（ActivityKit）を利用する場合も、軽量な状態スナップショットのみを端末内のプライベート App Group コンテナ（group.com.xiaohuwang.purrtouch）で共有し、外部プッシュサーバーには一切送信しません。"
           ]
         },
         {
-          "title": "2. モーションセンサー・オーディオ・触覚フィードバック",
+          "title": "2. センサー・オーディオ・触覚・愛猫カードの保存",
           "paragraphs": [
             "「3D ぬいぐるみ」画風を選択した場合、やわらかな視差表現のために端末内の CoreMotion 重力・傾きセンサー値をリアルタイムに参照します。センサー値はメモリ上で一時的に計算されるのみで、記録・保存・外部送信されることは一切ありません。",
-            "本アプリは AVAudioEngine および Core Haptics を用いて、内蔵のパブリックドメイン猫音声の再生、窓辺の環境音のリアルタイム合成、Taptic Engine 触覚フィードバックを端末内で処理します。おやすみタイマー作動中は、ロック画面中もゴロゴロ音と環境音を滑らかにフェードアウト再生するためシステムバックグラウンド音声機能のみを使用します。マイク権限は要求せず、録音は一切行いません。"
+            "本アプリは AVAudioEngine および Core Haptics を用いて、内蔵のパブリックドメイン猫音声の再生、窓辺の環境音のリアルタイム合成、Taptic Engine 触覚フィードバックを端末内で処理します。おやすみタイマー作動中は、ロック画面中もゴロゴロ音と環境音を滑らかにフェードアウト再生するためシステムバックグラウンド音声機能のみを使用します。マイク権限は要求せず、録音は一切行いません。",
+            "愛猫シェアカードの画像生成および任意の App Store QR コード生成は 100% 端末内で完結します。お客様が「写真に保存」をタップした場合のみ、生成画像を書き込むための写真追加専用権限（NSPhotoLibraryAddUsageDescription）を要求します。既存の写真ライブラリを読み取ったり送信したりすることは一切ありません。"
           ]
         },
         {
@@ -188,7 +192,7 @@
         {
           "title": "5. データの保持・削除およびお問い合わせ",
           "paragraphs": [
-            "すべての設定、猫の名前、なかよし手帳、ウィジェットスナップショットはお客様の端末内のみに保存されます。iOS / iPadOS から本アプリを削除することで、すべてのローカルデータが完全に消去されます。開発者はサーバー上にバックアップを保持しないため、遠隔での閲覧・復元・削除はできません。",
+            "すべての設定、猫の名前、気分メモ、なかよし手帳、ウィジェットスナップショットはお客様の端末内のみに保存されます。iOS / iPadOS から本アプリを削除することで、すべてのローカルデータが完全に消去されます。開発者はサーバー上にバックアップを保持しないため、遠隔での閲覧・復元・削除はできません。",
             "プライバシーに関するご質問やご要望は、サポートサイト https://ai-topic.cn より「もふ猫なで（PurrTouch）」と明記のうえ開発者 Wang xiaohu までお問い合わせください。"
           ]
         }
@@ -201,21 +205,22 @@
       "dateLabel": "시행 및 최종 업데이트",
       "developerLabel": "개발자",
       "supportLabel": "기술 지원 및 개인정보 문의",
-      "intro": "본 방침은 Wang xiaohu가 제공하는 iOS / iPadOS 앱 ‘고양이 쓰담(PurrTouch)’(홈 화면 및 잠금 화면 위젯 확장 프로그램 PurrTouchWidgets 포함)에 적용됩니다. 본 앱이 기기 내 설정과 교감 다이어리 기록을 저장하는 방식, 모션 센서 및 오디오 사용, 버전 업데이트 확인, 그리고 사용자의 데이터 관리 방법을 투명하게 안내합니다.",
-      "summary": "회원가입이 필요 없으며, 모든 핵심 쓰다듬기 및 수면 기능은 100% 기기 내 오프라인으로 동작합니다. 카메라, 사진, 위치, 마이크, 연락처 권한을 일절 요청하지 않습니다. 고양이 이름, 교감 다이어리, 설정은 모두 사용자 기기와 비공개 위젯 공유 그룹에만 저장되며, 광고나 앱 간 추적 기능이 전혀 없습니다.",
+      "intro": "본 방침은 Wang xiaohu가 제공하는 iOS / iPadOS 앱 ‘고양이 쓰담(PurrTouch)’(홈·잠금 화면 위젯 및 Dynamic Island 실시간 현황 확장 프로그램 PurrTouchWidgets 포함)에 적용됩니다. 기기 내 설정 및 교감 다이어리 보관 방식, 센서·오디오·선택적 쓰기 전용 사진 저장 권한 사용 및 데이터 관리 방법을 투명하게 안내합니다.",
+      "summary": "회원가입이 필요 없으며, 모든 핵심 쓰다듬기 및 수면 기능은 100% 기기 내 오프라인으로 동작합니다. 카메라, 위치, 마이크, 연락처 권한을 요구하지 않으며, 생성한 고양이 카드를 ‘사진 저장’할 때만 쓰기 전용 사진 추가 권한을 요청합니다(기존 사진은 일절 읽지 않음). 모든 기록은 기기 내에만 보관되며 광고와 앱 간 추적이 전혀 없습니다.",
       "sections": [
         {
-          "title": "1. 기기 내 설정 및 교감 다이어리 데이터",
+          "title": "1. 기기 내 설정, 교감 다이어리 및 실시간 현황",
           "paragraphs": [
-            "선호하는 환경과 휴식 기록을 유지하기 위해 본 앱은 선택한 고양이 품종, 화풍, 시점, 창밖 조명, 체형 비율, 감각 및 수면 설정과 사용자가 입력한 고양이 이름, 일별·누적 쓰다듬기 및 골골송 시간, 누적 거리, 선호 부위, 달성한 순간들을 사용자 기기 내 로컬 저장소(UserDefaults)에만 저장합니다.",
-            "홈 화면 또는 잠금 화면 위젯을 추가하면 Apple의 비공개 App Group 컨테이너(group.com.xiaohuwang.purrtouch)를 통해 본 앱과 PurrTouchWidgets 간에 요약 스냅샷만 동기화되며, 어떠한 데이터도 외부 서버로 전송되지 않습니다."
+            "선호하는 환경과 휴식 기록을 유지하기 위해 본 앱은 선택한 고양이 품종, 화풍, 시점, 창밖 조명, 체형 비율, 촉각 및 수면 환경음 설정과 사용자가 입력한 고양이 이름, 오늘의 마음 태그 및 한 줄 메모, 일별·누적 쓰다듬기 및 골골송 시간, 누적 거리, 선호 부위, 달성한 순간들을 사용자 기기 내 로컬 저장소(UserDefaults)에만 저장합니다.",
+            "홈·잠금 화면 위젯이나 Dynamic Island 수면 실시간 현황(ActivityKit)을 사용하는 경우에도 가벼운 상태 요약만 기기 내 Apple 비공개 App Group 컨테이너(group.com.xiaohuwang.purrtouch)에서 처리하며 외부 푸시 서버로 전송하지 않습니다."
           ]
         },
         {
-          "title": "2. 기기 모션 센서, 오디오 및 햅틱 피드백",
+          "title": "2. 모션 센서, 오디오, 햅틱 및 공유 카드 저장",
           "paragraphs": [
             "‘3D 플러시’ 화풍을 선택하면 부드러운 시차 효과를 표현하기 위해 기기 내 CoreMotion 중력 및 기울기 데이터를 실시간으로 읽습니다. 모션 값은 메모리에서만 일시적으로 계산되며 절대 기록, 저장 또는 외부 전송되지 않습니다.",
-            "본 앱은 AVAudioEngine 및 Core Haptics를 사용하여 내장된 퍼블릭 도메인 고양이 소리 재생, 창밖 환경음 실시간 합성, Taptic Engine 촉각 피드백을 기기 내에서 처리합니다. 수면 페이드아웃 타이머가 활성화된 경우 잠금 상태에서도 골골송과 환경음이 부드럽게 이어지도록 시스템 백그라운드 오디오 기능만 사용합니다. 마이크 권한을 요청하지 않으며 어떠한 소리도 녹음하지 않습니다."
+            "본 앱은 AVAudioEngine 및 Core Haptics를 사용하여 내장된 퍼블릭 도메인 고양이 소리 재생, 창밖 환경음 실시간 합성, Taptic Engine 촉각 피드백을 기기 내에서 처리합니다. 수면 페이드아웃 타이머가 활성화된 경우 잠금 상태에서도 골골송과 환경음이 부드럽게 이어지도록 시스템 백그라운드 오디오 기능만 사용합니다. 마이크 권한을 요청하지 않으며 어떠한 소리도 녹음하지 않습니다.",
+            "고양이 자랑 카드 이미지 렌더링과 선택적 App Store QR 코드는 100% 기기 내에서 로컬로 생성됩니다. 사용자가 ‘사진 저장’을 탭한 경우에만 생성된 이미지를 저장하기 위한 쓰기 전용 사진 추가 권한(NSPhotoLibraryAddUsageDescription)을 요청하며, 기존 사진 보관함을 열람하거나 업로드하지 않습니다."
           ]
         },
         {
@@ -235,7 +240,7 @@
         {
           "title": "5. 데이터 보관, 삭제 및 문의",
           "paragraphs": [
-            "모든 설정, 고양이 이름, 교감 다이어리 및 위젯 스냅샷은 오직 사용자의 기기 내에만 보관됩니다. iOS 또는 iPadOS에서 앱을 삭제하면 모든 로컬 데이터가 영구적으로 제거됩니다. 개발자는 서버 사본을 보관하지 않으므로 원격으로 접근하거나 복구할 수 없습니다.",
+            "모든 설정, 고양이 이름, 마음 메모, 교감 다이어리 및 위젯 스냅샷은 오직 사용자의 기기 내에만 보관됩니다. iOS 또는 iPadOS에서 앱을 삭제하면 모든 로컬 데이터가 영구적으로 제거됩니다. 개발자는 서버 사본을 보관하지 않으므로 원격으로 접근하거나 복구할 수 없습니다.",
             "개인정보 보호 관련 문의는 기술 지원 웹사이트 https://ai-topic.cn 을 통해 ‘고양이 쓰담(PurrTouch)’을 명시하여 개발자 Wang xiaohu에게 연락해 주시기 바랍니다."
           ]
         }
