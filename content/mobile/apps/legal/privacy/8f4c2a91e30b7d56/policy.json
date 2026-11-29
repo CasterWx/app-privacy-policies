@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "slug": "aeropane",
+  "effectiveDate": "2026-11-30",
+  "developer": "Wang xiaohu",
+  "supportUrl": "https://ai-topic.cn",
+  "defaultLanguage": "zh-Hans",
+  "languages": {
+    "zh-Hans": {
+      "label": "简体中文",
+      "appName": "舷窗之眼 · AeroPane",
+      "title": "隐私政策",
+      "dateLabel": "生效与更新日期",
+      "developerLabel": "开发者",
+      "supportLabel": "技术支持与隐私联系",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 应用「舷窗之眼 · AeroPane」（Bundle ID：com.xiaohuwang.aeropane）。本政策严格基于应用实际代码数据流撰写，如实说明飞行模式下的离线地理计算、传感器与相册权限使用、本地飞行护照存储、应用内购买以及你的数据控制权。",
+      "summary": "AeroPane 采用 100% 离线零后端架构，无需注册或登录账号。你的实时 GPS 位置、海拔、航迹角、陀螺仪姿态、机舱气压数据、相机画面以及飞行护照日志全部仅在你的设备本地处理和保存，绝不上传至开发者服务器。零广告、零第三方分析 SDK、零跨应用追踪。",
+      "sections": [
+        {
+          "title": "1. 100% 离线地理计算与本地数据存储",
+          "paragraphs": [
+            "AeroPane 内置只读全球多语地理数据库（aeropane_world.sqlite，含公开来源的全球机场、城市、山峰、湖泊、河流矢量与粗高程网格）。高空地标识别、WGS-84 地球曲率投影、离线 NOAA 太阳方位与选座计算以及 3D 透视云层地形渲染均完全在你的设备端侧完成，无需连接开发者服务器，飞行模式下即可完整使用。",
+            "你在「飞行护照」中主动记录的航段里程、解锁的山川地标徽章以及应用偏好设置（界面语言、公英制单位等）仅保存在你设备本机的应用沙盒（SwiftData 与 UserDefaults）中，开发者无法访问或读取。"
+          ]
+        },
+        {
+          "title": "2. 设备权限用途与最小化采集原则",
+          "paragraphs": [
+            "定位权限（仅使用应用期间，NSLocationWhenInUseUsageDescription）：仅在应用前台运行时读取被动 GPS 坐标、真实高度（altitude）、地速与航迹角，用于识别窗外地标并在拍照时写入照片 GPS EXIF。应用不申请后台持续定位权限（Always），也不会将任何轨迹坐标发送至网络。",
+            "相机权限（NSCameraUsageDescription）：仅用于实时叠加窗外 AR 地标 HUD 标注以及拍摄窗外航拍照，画面仅在设备内存中实时渲染，绝不上传。",
+            "运动与健身权限（NSMotionUsageDescription）：仅用于读取无磁力计陀螺仪相对姿态以稳定窗外视野，以及读取气压计相对变化以识别起飞加压、巡航与下降减压阶段（不会将气压计用于定位追踪）。",
+            "相册写入与照片选择权限（NSPhotoLibraryAddUsageDescription / PhotosPicker）：仅在你主动点击快门保存或导出航空明信片时写入系统相册，或在你主动于明信片工坊选图时读取你选中的单张照片。"
+          ]
+        },
+        {
+          "title": "3. 应用内购买与订阅（AeroPane Pro）",
+          "paragraphs": [
+            "AeroPane 提供可选的「AeroPane Pro」应用内购买方案（包括一次性终身买断与年度订阅），所有支付结算、票据验签、恢复购买以及退款或权益撤销同步均由 Apple App Store 与 StoreKit 2 独家处理。开发者不会接触你的银行卡号、账单信息或 Apple 账户密码。",
+            "Apple 依据其隐私政策处理交易，并向开发者（Wang xiaohu）提供标准的 App Store 服务器通知（ASSN V2）及汇总销售报告，详情请参阅 Apple 隐私政策：https://www.apple.com/legal/privacy/。"
+          ]
+        },
+        {
+          "title": "4. 版本更新检测、原生评分、零广告与零追踪",
+          "paragraphs": [
+            "在设备联网时，应用至多每 24 小时一次（或由你手动点击「检查更新」时）向 Apple 公开接口（itunes.apple.com/lookup）查询 AeroPane 的线上版本号，仅传递 Bundle ID 与地区代码，不含任何个人身份或位置信息。达成自然使用里程碑后，应用可能调用 Apple 原生评分弹窗（AppStore.requestReview）。",
+            "AeroPane 不集成任何第三方广告 SDK、统计分析埋点或跨应用追踪框架（隐私清单声明 NSPrivacyTracking = false），绝不出售或共享你的个人信息。Apple 可能依据你的设备诊断与分析设置向开发者提供匿名汇总的崩溃报告。",
+            "本隐私政策网页托管于 GitHub Pages，不含广告、统计脚本或我们设置的 Cookie；访问网页时 GitHub 可能记录基础服务器安全日志，详见 GitHub 隐私声明：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+          ]
+        },
+        {
+          "title": "5. 数据保存、删除与联系我们",
+          "paragraphs": [
+            "你的飞行护照日志、地标徽章与设置均仅保存在你的设备本地。你可随时在应用内左滑删除单条飞行日志，或在系统设置中随时撤销相机、定位、运动或相册权限，亦可通过卸载应用彻底清除全部本地数据。",
+            "如对本隐私政策有任何疑问或需要技术支持，请通过技术支持网址 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明涉及「AeroPane」。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "label": "English",
+      "appName": "AeroPane",
+      "title": "Privacy Policy",
+      "dateLabel": "Effective and updated",
+      "developerLabel": "Developer",
+      "supportLabel": "Support and privacy contact",
+      "intro": "This policy applies to AeroPane (Bundle ID: com.xiaohuwang.aeropane), an iOS and iPadOS app developed by Wang xiaohu. Written strictly from the app’s actual code and data flows, it explains how offline spatial calculations, device permissions, local flight logbooks, and StoreKit 2 purchases work.",
+      "summary": "AeroPane runs on a 100% offline, zero-backend architecture with no account or sign-in required. Your passive GPS position, altitude, ground track, gyroscope attitude, cabin barometer readings, camera preview, and flight logbooks are processed and stored exclusively on your device and are never uploaded to developer servers. Zero ads, zero analytics SDKs, and zero cross-app tracking.",
+      "sections": [
+        {
+          "title": "1. 100% Offline Spatial Computing and Local Storage",
+          "paragraphs": [
+            "AeroPane bundles a read-only offline global geographic database (aeropane_world.sqlite) compiled from public-domain and open datasets (GeoNames CC-BY 4.0, OurAirports, and Natural Earth). All landmark projection (WGS-84 ECEF/ENU Earth-curvature math), offline NOAA solar seat advising, and 3D Synthetic Vision terrain rendering run strictly on-device in airplane mode with zero developer backend.",
+            "Flight logs, unlocked landmark badges, and app preferences (display language, metric/imperial units) that you choose to save stay strictly in your device’s local sandbox (SwiftData and UserDefaults). The developer has no access to your local records."
+          ]
+        },
+        {
+          "title": "2. Device Permissions and Strict On-Device Use",
+          "paragraphs": [
+            "Location (When In Use only, NSLocationWhenInUseUsageDescription): Reads passive GPS latitude, longitude, altitude, ground speed, and course while AeroPane is open in the foreground to project window landmarks and optionally embed GPS EXIF in photos you capture. AeroPane does not request Always background location and never transmits your location to any server.",
+            "Camera (NSCameraUsageDescription): Used solely to display the live window AR HUD overlay and capture window snapshots on-device. Camera frames never leave your device.",
+            "Motion & Fitness (NSMotionUsageDescription): Uses the magnetometer-free gyroscope (.xArbitraryZVertical) to stabilize AR framing and the barometer (CMAltimeter) strictly to detect cabin pressurization phases.",
+            "Photos (NSPhotoLibraryAddUsageDescription / PhotosPicker): Used only when you explicitly save captured window photos or rendered postcards to your Photo Library, or select a photo inside Postcard Studio."
+          ]
+        },
+        {
+          "title": "3. In-App Purchases and Subscriptions (AeroPane Pro)",
+          "paragraphs": [
+            "AeroPane offers optional Pro plans (One-Time Lifetime Buyout and Annual Pass) via Apple StoreKit 2. All payment processing, receipt validation, purchase restoration, and refund or revocation synchronization are handled exclusively by Apple App Store. The developer never receives your payment details or Apple Account credentials.",
+            "Apple processes purchases under Apple’s Privacy Policy and provides standard App Store Server Notifications V2 and aggregated sales reports to the developer (Wang xiaohu). See Apple’s Privacy Policy: https://www.apple.com/legal/privacy/."
+          ]
+        },
+        {
+          "title": "4. Version Checks, Native Ratings, Zero Ads, and Zero Tracking",
+          "paragraphs": [
+            "When your device is online, AeroPane may check Apple’s public iTunes Lookup endpoint (itunes.apple.com/lookup) at most once every 24 hours—or when you manually tap Check for Updates—sending only the app Bundle ID and region code with no personal or location data. After natural usage milestones, AeroPane may invoke Apple’s native rating sheet (AppStore.requestReview).",
+            "AeroPane contains zero third-party advertising SDKs, zero analytics/telemetry SDKs, and zero cross-app tracking frameworks (NSPrivacyTracking = false), and never sells or shares personal data. Apple may provide anonymized crash and performance diagnostics based on your device settings.",
+            "This privacy policy page is hosted on GitHub Pages with no ads, analytics scripts, or cookies set by us. Standard web server logs are governed by GitHub’s privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement."
+          ]
+        },
+        {
+          "title": "5. Data Retention, Deletion, and Contact",
+          "paragraphs": [
+            "All flight logs, badges, and settings reside exclusively on your device. You may swipe to delete individual flight records inside the app, revoke device permissions at any time in iOS Settings, or uninstall AeroPane to remove all local app data.",
+            "For privacy questions or technical support, please contact Wang xiaohu via https://ai-topic.cn and reference AeroPane."
+          ]
+        }
+      ]
+    },
+    "zh-Hant": {
+      "label": "繁體中文",
+      "appName": "舷窗之眼 · AeroPane",
+      "title": "隱私權政策",
+      "dateLabel": "生效與更新日期",
+      "developerLabel": "開發者",
+      "supportLabel": "技術支援與隱私聯繫",
+      "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 應用程式「舷窗之眼 · AeroPane」（Bundle ID：com.xiaohuwang.aeropane）。本政策依據應用程式實際程式碼資料流撰寫，說明飛航模式下的離線地理運算、裝置權限使用、本機飛行護照儲存與應用程式內購買。",
+      "summary": "AeroPane 採用 100% 離線零後端架構，無需註冊或登入帳號。你的 GPS 位置、海拔、航跡角、陀螺儀姿態、機艙氣壓、相機畫面與飛行日誌皆僅在你的裝置本機處理與保存，絕不上傳至開發者伺服器。零廣告、零第三方分析 SDK、零跨 App 追蹤。",
+      "sections": [
+        {
+          "title": "1. 100% 離線地理運算與本機儲存",
+          "paragraphs": [
+            "AeroPane 內建唯讀全球多語地理資料庫（aeropane_world.sqlite）。高空地標投影、WGS-84 地球曲率校正、離線 NOAA 太陽方位選座計算與 3D 合成地形皆完全於裝置本機完成，無需連網即可使用。",
+            "你在「飛行護照」中記錄的航段、解鎖的地標徽章及偏好設定僅儲存於裝置本機沙盒（SwiftData 與 UserDefaults），開發者無法存取。"
+          ]
+        },
+        {
+          "title": "2. 裝置權限與最小化原則",
+          "paragraphs": [
+            "定位權限（僅限使用期間，NSLocationWhenInUseUsageDescription）：僅於前景使用時讀取被動 GPS 座標、高度與航跡角以辨識窗外地標及寫入照片 GPS EXIF，絕不申請背景持續定位，亦不上傳位置軌跡。",
+            "相機權限（NSCameraUsageDescription）：僅用於即時疊加窗外 AR 地標標註與拍攝航拍照，畫面僅在本機即時渲染。",
+            "動作與健身權限（NSMotionUsageDescription）：僅用於無磁力計陀螺儀穩定視野及氣壓計偵測機艙加壓與降壓階段。",
+            "相簿權限（NSPhotoLibraryAddUsageDescription / PhotosPicker）：僅在你主動儲存航拍照或明信片時寫入相簿，或在明信片工坊選圖時讀取你指定的相片。"
+          ]
+        },
+        {
+          "title": "3. 應用程式內購買（AeroPane Pro）",
+          "paragraphs": [
+            "AeroPane 透過 Apple StoreKit 2 提供選用的一次性終身買斷與年度訂閱方案。所有付款、驗證、恢復購買與退款撤銷同步皆由 Apple App Store 獨家處理。",
+            "Apple 依其隱私權政策處理交易，並向開發者（Wang xiaohu）提供標準的 App Store 伺服器通知（ASSN V2）及彙總銷售報告，詳見 Apple 隱私權政策：https://www.apple.com/legal/privacy/。"
+          ]
+        },
+        {
+          "title": "4. 版本檢查、原生評分、零廣告與零追蹤",
+          "paragraphs": [
+            "連網時應用程式至多每 24 小時一次（或手動點擊檢查更新時）向 Apple 公開介面（itunes.apple.com/lookup）查詢版本號，僅傳送 Bundle ID 與地區代碼，不含任何個人或位置資訊。",
+            "AeroPane 不含任何第三方廣告 SDK、統計分析或跨 App 追蹤（NSPrivacyTracking = false），絕不出售或共享你的個人資料。",
+            "本隱私權政策託管於 GitHub Pages，不含廣告與追蹤腳本；基本伺服器存取紀錄依 GitHub 隱私聲明處理：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+          ]
+        },
+        {
+          "title": "5. 資料刪除與聯繫方式",
+          "paragraphs": [
+            "所有飛行護照紀錄與設定皆僅留存於本機。你可隨時於應用內刪除航段紀錄、於系統設定撤銷權限，或解除安裝應用程式以清除全部本機資料。",
+            "如有任何疑問或需技術支援，請透過 https://ai-topic.cn 聯繫開發者 Wang xiaohu 並註明「AeroPane」。"
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "label": "日本語",
+      "appName": "AeroPane",
+      "title": "プライバシーポリシー",
+      "dateLabel": "発効・更新日",
+      "developerLabel": "開発者",
+      "supportLabel": "サポートおよびプライバシー連絡先",
+      "intro": "本ポリシーは Wang xiaohu が提供する iOS / iPadOS アプリ「AeroPane」（Bundle ID: com.xiaohuwang.aeropane）に適用されます。実際のコードとデータフローに基づき、オフライン空間計算、端末権限、ローカル保存、およびアプリ内課金について説明します。",
+      "summary": "AeroPane はアカウント不要・100% オフラインのゼロバックエンド設計です。GPS 位置、高度、航跡、ジャイロ姿勢、客室気圧、カメラ映像、フライト記録はすべて端末内のみで処理・保存され、開発者サーバーへ送信されることはありません。広告・分析 SDK・トラッキングは一切ありません。",
+      "sections": [
+        {
+          "title": "1. 100% オフライン処理と端末内保存",
+          "paragraphs": [
+            "AeroPane は公開データ（GeoNames CC-BY 4.0、OurAirports、Natural Earth）から構築した読み取り専用オフライン地理データベースを内蔵しています。地球曲率を考慮した AR 投影、NOAA 太陽方位による座席提案、3D 合成地形描画はすべて機内モードの端末内で完結します。",
+            "フライトパスポートの記録やバッジ、言語・単位設定は端末のローカル領域（SwiftData / UserDefaults）のみに保存されます。"
+          ]
+        },
+        {
+          "title": "2. 端末権限の利用目的",
+          "paragraphs": [
+            "位置情報（使用中のみ）：フォアグラウンド利用時に受動 GPS の位置・高度・航跡を取得し、窓外ランドマーク特定および撮影写真への GPS EXIF 付与に使用します。バックグラウンド常時測位は要求せず、位置履歴を外部送信しません。",
+            "カメラ：窓外 AR ラベル表示および写真撮影のみに使用します。",
+            "モーションとフィットネス：磁気センサーを使わないジャイロによる視野安定化と、気圧計による客室加圧フェーズ検知のみに使用します。",
+            "写真ライブラリ：撮影した写真やポストカードを保存する際、またはポストカード工房でユーザーが選んだ画像を読み込む際のみ使用します。"
+          ]
+        },
+        {
+          "title": "3. アプリ内課金（AeroPane Pro）",
+          "paragraphs": [
+            "買い切りプランおよび年額プランの決済・検証・復元・返金同期はすべて Apple StoreKit 2 によって処理されます。開発者が支払い情報を受け取ることはありません。Apple は標準の App Store サーバー通知（ASSN V2）および集計売上レポートを開発者へ提供する場合があります（https://www.apple.com/legal/privacy/）。"
+          ]
+        },
+        {
+          "title": "4. アップデート確認・トラッキングなし",
+          "paragraphs": [
+            "オンライン時に最大24時間ごと（または手動確認時）に Apple 公開の iTunes Lookup API へ Bundle ID と地域コードのみを送信して最新版を確認する場合があります。第三者広告・分析 SDK・トラッキングは一切含みません（NSPrivacyTracking = false）。"
+          ]
+        },
+        {
+          "title": "5. データの削除とお問い合わせ",
+          "paragraphs": [
+            "記録されたフライトログはアプリ内から削除でき、アプリを削除することで端末内の全データが消去されます。ご質問は https://ai-topic.cn より「AeroPane」と明記のうえ開発者 Wang xiaohu までご連絡ください。"
+          ]
+        }
+      ]
+    }
+  }
+}
