@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "slug": "choppass",
+  "effectiveDate": "2026-12-01",
+  "developer": "Wang xiaohu",
+  "supportUrl": "https://ai-topic.cn",
+  "defaultLanguage": "zh-Hans",
+  "languages": {
+    "zh-Hans": {
+      "label": "简体中文",
+      "appName": "食签 · ChopPass",
+      "title": "隐私政策",
+      "dateLabel": "生效与更新日期",
+      "developerLabel": "开发者",
+      "supportLabel": "技术支持与隐私联系",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 应用「食签 · ChopPass」（主应用 Bundle ID：com.xiaohuwang.choppass；分享扩展：com.xiaohuwang.choppass.MenuShareExtension）。本政策严格基于应用实际代码数据流撰写，如实说明离线菜单识别、饮食忌口与本地存储、相机与相册权限、外部地图跳转、应用内购买以及你的数据控制权。",
+      "summary": "ChopPass 采用 100% 端侧离线菜单解码架构，无需注册或登录账号。你拍摄或选取的菜单照片、饮食与过敏忌口配置、收藏菜品、自定义酒店打车卡以及行前清单进度全部仅在你的设备本地处理和保存，绝不上传至开发者服务器。应用不请求定位权限，零广告、零第三方分析 SDK、零跨应用追踪。",
+      "sections": [
+        {
+          "title": "1. 端侧离线菜单解码与本地数据存储",
+          "paragraphs": [
+            "ChopPass 内置只读离线中餐图鉴与旅行数据库（choppass_dishes.sqlite，含 1,680 道常见菜品解析、食材词库、OCR 纠错词表及中国 12 座热门入境城市交通地标）。菜单文字识别（Apple Vision OCR）、菜名匹配与过敏原红绿灯分析、离线中文普通话语音播报（AVSpeechSynthesizer）以及 iOS 18 系统端侧离线翻译语言包状态检查（Translation 框架）均完全在你的设备本地执行，无需开发者后端服务器。",
+            "你的饮食与过敏偏好、辣度上限、界面语言、收藏菜品、自定义酒店/地址卡片、10 步法行前清单进度及免费体验次数仅存储在设备本地的 UserDefaults 与应用组沙盒（App Group：group.com.xiaohuwang.choppass）中，仅用于在主应用、分享扩展（MenuShareExtension）与快捷指令（App Intents）之间同步设置。通过分享扩展或快捷指令传入的临时菜单截屏副本仅用于端侧识别，并在超过 1 小时后自动从本地收件箱目录清理删除。"
+          ]
+        },
+        {
+          "title": "2. 设备权限用途与最小化原则",
+          "paragraphs": [
+            "相机权限（NSCameraUsageDescription）：仅在你主动使用相机拍摄纸质中文菜单时于设备端侧进行实时 OCR 文字识别，照片绝不上传至开发者或第三方服务器。",
+            "照片选择与相册写入权限（PhotosPicker / NSPhotoLibraryAddUsageDescription）：系统照片选择器仅读取你主动选中的单张菜单截屏或照片；仅在你主动导出并保存菜品图鉴分享卡时才会向系统相册写入图片。",
+            "分享扩展（MenuShareExtension）：仅在你从系统相册或其他应用主动通过系统分享面板将菜单截图发送给 ChopPass 时，在本地以低内存流式降采样方式完成离线识别。应用不请求 GPS 定位、通讯录、麦克风或健康数据权限。"
+          ]
+        },
+        {
+          "title": "3. 可选外部地图跳转与餐饮安全提示",
+          "paragraphs": [
+            "在景点或打车卡界面点击「Apple 地图」或「高德地图」按钮时，应用仅通过系统链接（maps.apple.com、iosamap:// 或 uri.amap.com）将所选地点的公开名称与坐标传递给对应地图应用以便导航。离开 ChopPass 后的数据处理由对应第三方地图服务商的隐私政策管辖。",
+            "ChopPass 的菜品成分解析与过敏原红绿灯仅作中餐饮食参考，不构成医疗建议；不同餐厅用油、配方及交叉污染情况存在差异，重度过敏请务必当面向店员出示中文过敏声明卡并口头确认。"
+          ]
+        },
+        {
+          "title": "4. 应用内购买（ChopPass 旅行通票）",
+          "paragraphs": [
+            "ChopPass 提供可选的一次性买断非消耗型内购「ChopPass Trip Pass」（产品 ID：com.xiaohuwang.choppass.trippass，无自动续费订阅）。所有支付结算、票据验签、恢复购买以及退款或权益撤销同步均由 Apple App Store 与 StoreKit 2 独家处理，开发者不会接触你的银行卡号、账单地址或 Apple 账户密码。",
+            "Apple 依据其隐私政策处理交易，并向开发者（Wang xiaohu）提供标准的 App Store 服务器通知（ASSN V2）及汇总销售报告，详情请参阅 Apple 隐私政策：https://www.apple.com/legal/privacy/。"
+          ]
+        },
+        {
+          "title": "5. 版本更新检测、原生评分、零广告与零追踪",
+          "paragraphs": [
+            "在设备联网时，应用至多每 24 小时一次（或由你手动点击「检查更新」时）向 Apple 公开接口（itunes.apple.com/lookup）查询 ChopPass 的线上版本号，仅传递 Bundle ID 与地区代码，不含任何个人身份或设备位置信息。达成自然使用里程碑后，应用可能调用 Apple 原生评分弹窗（AppStore.requestReview）。",
+            "ChopPass 不集成任何第三方广告 SDK、统计分析埋点或跨应用追踪框架（隐私清单声明 NSPrivacyTracking = false），绝不出售或共享你的个人信息。Apple 可能依据你的设备诊断与分析设置向开发者提供匿名汇总的崩溃报告。",
+            "本隐私政策网页托管于 GitHub Pages，不含广告、统计脚本或我们设置的 Cookie；访问网页时 GitHub 可能记录基础服务器安全日志，详见 GitHub 隐私声明：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+          ]
+        },
+        {
+          "title": "6. 数据保存、删除与联系我们",
+          "paragraphs": [
+            "你的所有饮食配置、收藏菜品、自定义酒店卡与清单进度均仅保存在你的设备本地。你可随时在应用内删除自定义酒店卡或清除点单记录，在 iOS 系统设置中随时撤销相机或相册权限，或通过卸载应用彻底清除全部本地与应用组数据。",
+            "如对本隐私政策有任何疑问或需要技术支持，请通过技术支持网址 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明涉及「ChopPass」。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "label": "English",
+      "appName": "ChopPass",
+      "title": "Privacy Policy",
+      "dateLabel": "Effective and updated",
+      "developerLabel": "Developer",
+      "supportLabel": "Support and privacy contact",
+      "intro": "This policy applies to ChopPass (Bundle ID: com.xiaohuwang.choppass; Share Extension: com.xiaohuwang.choppass.MenuShareExtension), an iOS and iPadOS app developed by Wang xiaohu. Written strictly from the app’s actual code and data flows, it explains on-device menu OCR, local dietary storage, camera and photo permissions, optional map links, and StoreKit 2 purchases.",
+      "summary": "ChopPass runs on a 100% on-device offline menu decoding architecture with no account or sign-in required. Menu photos you scan or share, your dietary and allergy settings, favorite dishes, custom hotel taxi cards, and pre-flight checklist progress are processed and stored strictly on your device and are never uploaded to developer servers. ChopPass requests no location permission and includes zero ads, zero analytics SDKs, and zero cross-app tracking.",
+      "sections": [
+        {
+          "title": "1. On-Device Offline Menu Decoding and Local Storage",
+          "paragraphs": [
+            "ChopPass bundles a read-only offline SQLite culinary atlas and China travel database (choppass_dishes.sqlite) containing 1,680 dishes, an ingredient lexicon, OCR typo mappings, and landmarks for 12 major inbound cities. Menu text recognition (Apple Vision OCR), culinary dish matching, allergen traffic-light evaluation, offline Mandarin speech synthesis (AVSpeechSynthesizer), and optional iOS 18 on-device translation language pack availability checks (Translation framework) all execute locally on your device with zero developer backend.",
+            "Your dietary and allergy preferences, spice tolerance, UI language, favorite dishes, saved hotel/place cards, 10-step pre-flight checklist progress, and free decode counter are stored strictly on-device in UserDefaults and the local App Group container (group.com.xiaohuwang.choppass) shared exclusively among the main app, MenuShareExtension, and App Intents Shortcuts. Temporary menu screenshot copies staged in the local App Group inbox for Share Sheet or Shortcut handoff are automatically purged after 1 hour."
+          ]
+        },
+        {
+          "title": "2. Device Permissions and Strict Minimal Access",
+          "paragraphs": [
+            "Camera (NSCameraUsageDescription): Used solely when you scan printed Chinese menus for on-device Vision OCR. Captured menu images never leave your device.",
+            "Photos (PhotosPicker / NSPhotoLibraryAddUsageDescription): The system photo picker grants access only to the specific menu screenshot or photo you choose to decode; Photo Library add permission is used solely when you explicitly export and save a dish atlas share card.",
+            "Share Extension (MenuShareExtension): Processes only the menu screenshot you explicitly share to ChopPass via the iOS Share Sheet using low-memory on-device streaming. ChopPass does not request GPS location, Contacts, Microphone, or Health permissions."
+          ]
+        },
+        {
+          "title": "3. Optional External Map Links and Culinary Reference Notice",
+          "paragraphs": [
+            "When you tap Apple Maps or Amap on a Taxi or Attraction card, ChopPass opens the destination’s public name and coordinates via standard system URLs (maps.apple.com, iosamap://, or uri.amap.com). Once you leave ChopPass, any activity inside an external map app is governed by that provider’s privacy policy.",
+            "ChopPass dish ingredient explanations and allergen traffic lights are for culinary reference only and do not constitute medical advice. Kitchen oils, recipes, and cross-contamination vary by restaurant; travelers with severe allergies should always show the full-screen Chinese allergy declaration card and confirm directly with staff."
+          ]
+        },
+        {
+          "title": "4. In-App Purchase (ChopPass Trip Pass)",
+          "paragraphs": [
+            "ChopPass offers an optional one-time Non-Consumable purchase, ChopPass Trip Pass (product ID: com.xiaohuwang.choppass.trippass, with no recurring subscription). All billing, receipt verification, purchase restoration, and refund or revocation synchronization are handled exclusively by Apple App Store and StoreKit 2. The developer never sees your payment details or Apple Account credentials.",
+            "Apple processes transactions under Apple’s Privacy Policy and provides standard App Store Server Notifications V2 (ASSN V2) and aggregated sales reports to the developer (Wang xiaohu). See Apple’s Privacy Policy: https://www.apple.com/legal/privacy/."
+          ]
+        },
+        {
+          "title": "5. Version Checks, Native Ratings, Zero Ads, and Zero Tracking",
+          "paragraphs": [
+            "When online, ChopPass may query Apple’s public iTunes Lookup endpoint (itunes.apple.com/lookup) at most once every 24 hours—or when you manually tap Check for Updates—sending only the app Bundle ID and region code with no personal or location data. After natural usage milestones, ChopPass may invoke Apple’s native rating prompt (AppStore.requestReview).",
+            "ChopPass contains zero third-party advertising SDKs, zero analytics or telemetry SDKs, and zero cross-app tracking frameworks (NSPrivacyTracking = false), and never sells or shares personal data. Apple may provide anonymized crash diagnostics according to your device settings.",
+            "This privacy policy page is hosted on GitHub Pages with no ads, analytics scripts, or cookies set by us. Standard web server logs are governed by GitHub’s privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement."
+          ]
+        },
+        {
+          "title": "6. Data Retention, Deletion, and Contact",
+          "paragraphs": [
+            "All dietary settings, saved hotels, favorites, and checklist progress stay exclusively on your device. You may delete saved places or clear orders inside the app, revoke Camera or Photos permissions anytime in iOS Settings, or uninstall ChopPass to erase all local and App Group data.",
+            "For privacy questions or technical support, please contact Wang xiaohu via https://ai-topic.cn and reference ChopPass."
+          ]
+        }
+      ]
+    },
+    "zh-Hant": {
+      "label": "繁體中文",
+      "appName": "食簽 · ChopPass",
+      "title": "隱私權政策",
+      "dateLabel": "生效與更新日期",
+      "developerLabel": "開發者",
+      "supportLabel": "技術支援與隱私聯繫",
+      "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 應用程式「食簽 · ChopPass」（主應用 Bundle ID：com.xiaohuwang.choppass；分享延伸功能：com.xiaohuwang.choppass.MenuShareExtension）。本政策依據應用程式實際程式碼資料流撰寫，說明離線菜單辨識、本機飲食偏好儲存、裝置權限、外部地圖跳轉與應用程式內購買。",
+      "summary": "ChopPass 採用 100% 裝置端離線菜單解碼架構，無需註冊或登入帳號。你拍攝或選取的菜單照片、飲食與過敏設定、收藏菜品、自訂飯店叫車卡與行前清單進度皆僅在你的裝置本機處理與保存，絕不上傳至開發者伺服器。應用程式不要求定位權限，零廣告、零第三方分析 SDK、零跨 App 追蹤。",
+      "sections": [
+        {
+          "title": "1. 裝置端離線菜單解碼與本機儲存",
+          "paragraphs": [
+            "ChopPass 內建唯讀離線中餐圖鑑資料庫（choppass_dishes.sqlite，含 1,680 道菜品解析、食材詞庫、OCR 糾錯詞表及 12 座城市地標）。菜單文字辨識（Apple Vision OCR）、過敏原紅綠燈評估、離線中文語音播報（AVSpeechSynthesizer）與 iOS 18 系統端側離線翻譯語言包檢查（Translation 框架）均完全於裝置本機完成。",
+            "你的飲食與過敏忌口設定、辣度上限、介面語言、收藏菜品、自訂飯店卡片、行前清單進度與免費次數僅儲存於本機 UserDefaults 與 App Group 容器（group.com.xiaohuwang.choppass），僅供主應用、分享延伸功能（MenuShareExtension）及捷徑同步使用。暫存於本機收件匣的截圖副本會在超過 1 小時後自動清除。"
+          ]
+        },
+        {
+          "title": "2. 裝置權限與最小化原則",
+          "paragraphs": [
+            "相機權限（NSCameraUsageDescription）：僅於你主動拍攝紙本中文菜單時在裝置本機進行離線 OCR 辨識，影像絕不上傳。",
+            "相片選取與相簿寫入權限（PhotosPicker / NSPhotoLibraryAddUsageDescription）：僅讀取你主動選取的單張菜單截圖或相片；僅在你主動匯出菜品圖鑑分享卡時寫入系統相簿。",
+            "分享延伸功能（MenuShareExtension）：僅於你主動透過系統分享面板傳送菜單截圖至 ChopPass 時，於本機完成離線解析。應用程式不要求 GPS 定位、聯絡人、麥克風或健康資料權限。"
+          ]
+        },
+        {
+          "title": "3. 選用外部地圖跳轉與飲食參考聲明",
+          "paragraphs": [
+            "點擊景點或叫車卡中的「Apple 地圖」或「高德地圖」按鈕時，僅透過系統連結（maps.apple.com、iosamap:// 或 uri.amap.com）傳遞該地點的公開名稱與座標，離開本應用後依各第三方地圖隱私權政策處理。",
+            "菜品解析與過敏原提示僅作飲食參考，不構成醫療建議；重度過敏者請務必向店員出示全螢幕中文過敏聲明卡並當面確認。"
+          ]
+        },
+        {
+          "title": "4. 應用程式內購買（ChopPass 旅行通票）",
+          "paragraphs": [
+            "ChopPass 提供選用的一次性買斷非消耗型內購「ChopPass Trip Pass」（產品 ID：com.xiaohuwang.choppass.trippass，無訂閱續費）。所有付款、驗證、恢復購買與退款撤銷同步皆由 Apple App Store 與 StoreKit 2 獨家處理。",
+            "Apple 依其隱私權政策處理交易，並向開發者（Wang xiaohu）提供標準的 App Store 伺服器通知（ASSN V2）及彙總銷售報告，詳見 Apple 隱私權政策：https://www.apple.com/legal/privacy/。"
+          ]
+        },
+        {
+          "title": "5. 版本檢查、原生評分、零廣告與零追蹤",
+          "paragraphs": [
+            "連網時應用程式至多每 24 小時一次（或手動點擊檢查更新時）向 Apple 公開介面（itunes.apple.com/lookup）查詢版本號，僅傳送 Bundle ID 與地區代碼，不含任何個人或位置資訊。",
+            "ChopPass 不含任何第三方廣告 SDK、統計分析或跨 App 追蹤（NSPrivacyTracking = false），絕不出售或共享你的個人資料。",
+            "本隱私權政策託管於 GitHub Pages，不含廣告與追蹤腳本；基本伺服器存取紀錄依 GitHub 隱私聲明處理：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+          ]
+        },
+        {
+          "title": "6. 資料刪除與聯繫方式",
+          "paragraphs": [
+            "所有設定與自訂卡片均僅留存於本機。你可隨時於應用內刪除資料、於系統設定撤銷權限，或解除安裝應用程式以清除全部本機與 App Group 資料。",
+            "如有任何疑問或需技術支援，請透過 https://ai-topic.cn 聯繫開發者 Wang xiaohu 並註明「ChopPass」。"
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "label": "日本語",
+      "appName": "ChopPass",
+      "title": "プライバシーポリシー",
+      "dateLabel": "発効・更新日",
+      "developerLabel": "開発者",
+      "supportLabel": "サポートおよびお問い合わせ",
+      "intro": "本ポリシーは、Wang xiaohu が提供する iOS / iPadOS アプリ「ChopPass」（Bundle ID：com.xiaohuwang.choppass、共有拡張機能：com.xiaohuwang.choppass.MenuShareExtension）に適用されます。実際のコードとデータフローに基づき、オフラインメニュー解析、ローカル保存、端末権限、外部マップ連携、およびアプリ内課金について説明します。",
+      "summary": "ChopPass はアカウント登録・ログイン不要の 100% 端末内オフライン解析アーキテクチャを採用しています。撮影したメニュー写真、アレルギー・食事制限設定、お気に入り料理、保存したホテルカード、出発前チェックリストの進捗はすべて端末内でのみ処理・保存され、開発者サーバーへ送信されることはありません。位置情報権限は要求せず、広告・第三者分析 SDK・クロスアプリトラッキングも一切含みません。",
+      "sections": [
+        {
+          "title": "1. 端末内オフライン解析とローカル保存",
+          "paragraphs": [
+            "ChopPass には 1,680 品目の中華料理データ、食材辞典、OCR 誤認識補正マップ、主要 12 都市のランドマークを収録した読み取り専用 SQLite データベース（choppass_dishes.sqlite）が内蔵されています。メニュー文字認識（Apple Vision OCR）、アレルゲン信号機判定、オフライン中国語音声読み上げ（AVSpeechSynthesizer）、および iOS 18 端末内翻訳パックの状態確認（Translation フレームワーク）はすべて端末内で完結します。",
+            "食事制限・アレルギー設定、辛さ上限、表示言語、お気に入り料理、保存したホテルカード、出発前チェックリストの進捗は、端末内の UserDefaults および App Group コンテナ（group.com.xiaohuwang.choppass）にのみ保存され、本体アプリ・共有拡張機能（MenuShareExtension）・ショートカット間での同期にのみ使用されます。共有拡張機能から一時保存されたスクリーンショットは 1 時間後に自動削除されます。"
+          ]
+        },
+        {
+          "title": "2. 端末権限の利用目的",
+          "paragraphs": [
+            "カメラ（NSCameraUsageDescription）：紙の中国語メニューをオフラインでスキャンし文字認識するためにのみ使用します。画像が外部へ送信されることはありません。",
+            "写真（PhotosPicker / NSPhotoLibraryAddUsageDescription）：メニュー解析のためにユーザーが選択した画像のみを読み込みます。写真ライブラリへの保存権限は、料理図鑑カードを書き出して保存する場合にのみ使用します。",
+            "共有拡張機能（MenuShareExtension）：システム共有シートから ChopPass へ渡されたメニュー画像のみを端末内で省メモリ解析します。GPS 位置情報、連絡先、マイク、ヘルスケア権限は要求しません。"
+          ]
+        },
+        {
+          "title": "3. 外部マップ連携と食事に関するご注意",
+          "paragraphs": [
+            "タクシーカードや観光スポット画面から「Apple マップ」または「高徳地図（Amap）」を開く場合、公開されている施設名・座標を標準 URL（maps.apple.com、iosamap://、uri.amap.com）で渡します。外部マップアプリでの取り扱いは各提供元のプライバシーポリシーに従います。",
+            "本アプリの料理解説およびアレルゲン表示は一般的な参考情報であり、医療アドバイスではありません。重度のアレルギーをお持ちの場合は、必ず全画面の中国語アレルギー申告カードを提示し店舗スタッフに直接ご確認ください。"
+          ]
+        },
+        {
+          "title": "4. アプリ内課金（ChopPass Trip Pass）",
+          "paragraphs": [
+            "ChopPass は買い切り型（非消耗型）のアプリ内課金「ChopPass Trip Pass」（製品 ID：com.xiaohuwang.choppass.trippass、サブスクリプションなし）を提供しています。決済、レシート検証、購入の復元、返金・取り消し同期はすべて Apple App Store と StoreKit 2 により処理されます。",
+            "Apple は同社のプライバシーポリシーに基づき取引を処理し、開発者（Wang xiaohu）へ標準の App Store サーバー通知（ASSN V2）および集計売上レポートを提供します。詳細は Apple のプライバシーポリシー（https://www.apple.com/legal/privacy/）をご確認ください。"
+          ]
+        },
+        {
+          "title": "5. バージョン確認、ネイティブ評価、広告・追跡なし",
+          "paragraphs": [
+            "オンライン時、アプリは最大 24 時間に 1 回（または手動更新チェック時）Apple の公開 iTunes Lookup API（itunes.apple.com/lookup）へ Bundle ID と地域コードのみを送信して最新バージョンを確認します。また、自然な利用マイルストーン到達時に Apple 標準の評価ダイアログ（AppStore.requestReview）を表示する場合があります。",
+            "ChopPass は広告 SDK、第三者解析 SDK、トラッキングフレームワークを一切含まず（NSPrivacyTracking = false）、個人情報を販売・共有しません。",
+            "本プライバシーポリシーページは GitHub Pages で公開されており、広告や分析スクリプトは含まれません。サーバーログは GitHub のプライバシー声明（https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement）に従います。"
+          ]
+        },
+        {
+          "title": "6. データの削除およびお問い合わせ",
+          "paragraphs": [
+            "すべての設定や保存データは端末内にのみ保管されます。アプリ内での削除、iOS 設定からの権限取り消し、またはアプリのアンインストールによりローカルおよび App Group データを完全に削除できます。",
+            "本ポリシーやサポートに関するお問い合わせは、https://ai-topic.cn より「ChopPass」と明記のうえ開発者 Wang xiaohu までご連絡ください。"
+          ]
+        }
+      ]
+    }
+  }
+}
