@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "slug": "rpg-player",
+  "effectiveDate": "2026-12-13",
+  "developer": "Wang xiaohu",
+  "supportUrl": "https://ai-topic.cn",
+  "defaultLanguage": "zh-Hans",
+  "languages": {
+    "zh-Hans": {
+      "label": "简体中文",
+      "appName": "RPG 播放器 · RPG Player",
+      "title": "隐私政策",
+      "dateLabel": "生效与更新日期",
+      "developerLabel": "开发者",
+      "supportLabel": "技术支持与隐私联系",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 应用「RPG 播放器 · RPG Player」（Bundle ID：com.xiaohuwang.pocketdeck）。本政策严格基于应用实际代码数据流撰写，如实说明本地 HTML5/RPG 工程沙盒运行、独立存档与音频缓存、局域网 Wi-Fi 传包、系统文件与相册选择器、App Store 买断交易以及你的数据控制权。",
+      "summary": "RPG 播放器是一款 100% 端侧本地运行的 HTML5 与互动 RPG 工程运行容器，无需注册或登录账号。你导入的项目包、自定义封面、操控布局、独立存档快照及日志数据全部仅保存在你的设备本地沙盒中，绝不上传至开发者服务器。应用无广告、无第三方统计分析 SDK、无跨应用追踪。",
+      "sections": [
+        {
+          "title": "1. 本地离线运行与端侧存储",
+          "paragraphs": [
+            "RPG 播放器通过本机回环地址（127.0.0.1）上的轻量本地 HTTP 服务与系统 WKWebView 为你导入的本地 HTML5、RPG Maker MV/MZ、TyranoScript、Twine、Godot Web 等项目提供离线运行环境，并按项目分配独立的 WKWebsiteDataStore 沙盒以隔离 localStorage 与 IndexedDB 进度。",
+            "你导入的工程文件、自定义封面图片、虚拟手柄布局、存档快照（.pdsave.json）以及实时 Ogg 音频解码缓存（上限约 250 MB，位于系统缓存目录）均仅保存在设备本地存储中，开发者无法访问或收集你的任何项目内容与存档。"
+          ]
+        },
+        {
+          "title": "2. 设备权限与最小化访问",
+          "paragraphs": [
+            "本地网络权限（NSLocalNetworkUsageDescription）：仅在你主动开启「局域网 Wi-Fi 传包」时于同一局域网内启动临时本地接收服务，用于从你的电脑浏览器直接流式传输项目压缩包；关闭传包页面后服务立即停止，全程不经过任何外部或开发者服务器。",
+            "文件与照片选择器（UIDocumentPicker / PhotosPicker）：系统文件选择器与照片选择器仅在你主动导入本地工程包、导入存档或更换自定义封面图时，读取你明确勾选的单个文件、文件夹或图片，应用不申请完整相册读取、相机、麦克风、定位或通讯录权限。",
+            "外接游戏手柄（GameController 框架）：仅在本地读取已配对蓝牙手柄的按键输入以驱动运行中的项目，不采集或上传外设信息。"
+          ]
+        },
+        {
+          "title": "3. 应用付费买断与 Apple 交易报告",
+          "paragraphs": [
+            "RPG 播放器采用 App Store 一次性付费买断方式分发，应用内无订阅、无内购付费墙、无第三方广告。所有购买结算与退款均由 Apple App Store 独家处理，开发者不会接触你的银行卡或 Apple 账户凭据。",
+            "Apple 依据其隐私政策处理交易，并向开发者（Wang xiaohu）提供标准的 App Store 交易通知（ASSN V2）及汇总销售报告。详情请参阅 Apple 隐私政策：https://www.apple.com/legal/privacy/。"
+          ]
+        },
+        {
+          "title": "4. 版本更新检测、原生评分与零追踪",
+          "paragraphs": [
+            "在设备联网时，应用至多每 24 小时一次（或由你手动点击「检查更新」时）向 Apple 公开接口（itunes.apple.com/lookup）查询线上版本号，仅传递 Bundle ID 与地区代码，不包含个人身份或位置信息。达成自然使用里程碑后，应用可能调用 Apple 原生评分弹窗（AppStore.requestReview）。",
+            "RPG 播放器不集成任何第三方广告 SDK、统计埋点或跨应用追踪框架（隐私清单声明 NSPrivacyTracking = false），绝不出售或共享你的个人数据。Apple 可能依据你的设备诊断设置向开发者提供匿名汇总的崩溃日志。",
+            "本隐私政策网页托管于 GitHub Pages，不含广告、统计脚本或我们设置的 Cookie；访问网页时的基础服务器日志由 GitHub 隐私声明管辖：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+          ]
+        },
+        {
+          "title": "5. 数据删除与联系我们",
+          "paragraphs": [
+            "你可随时在应用内删除任意已导入项目、存档快照或清理音频解码缓存，也可在 iOS 设置中随时关闭本地网络权限，或通过卸载应用彻底清除全部本地数据。",
+            "如对本隐私政策有任何疑问或需要技术支持，请通过技术支持网址 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明涉及「RPG Player」。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "label": "English",
+      "appName": "RPG Player",
+      "title": "Privacy Policy",
+      "dateLabel": "Effective and updated",
+      "developerLabel": "Developer",
+      "supportLabel": "Support and privacy contact",
+      "intro": "This policy applies to RPG Player (Bundle ID: com.xiaohuwang.pocketdeck), an iOS and iPadOS application developed by Wang xiaohu. Written strictly from the app's actual code and data flows, it explains local HTML5/RPG runtime hosting, isolated save storage, optional LAN Wi-Fi transfer, system pickers, and App Store purchase handling.",
+      "summary": "RPG Player is a 100% on-device offline runtime container for local HTML5, RPG, and interactive fiction projects with no account or sign-in required. Imported packages, custom cover images, gamepad layouts, save snapshots, and console logs remain exclusively on your device and are never uploaded to developer servers. The app has zero ads, zero analytics SDKs, and zero cross-app tracking.",
+      "sections": [
+        {
+          "title": "1. On-Device Offline Runtime and Local Storage",
+          "paragraphs": [
+            "RPG Player hosts local HTML5, RPG Maker MV/MZ, TyranoScript, Twine, and Godot Web projects via an embedded loopback HTTP server (127.0.0.1) inside WKWebView, assigning each project an isolated WKWebsiteDataStore to keep localStorage and IndexedDB progress separated on-device.",
+            "All imported project archives, custom cover art, virtual controller layouts, save snapshots (.pdsave.json), and local audio decode caches (capped at ~250 MB in the system Caches folder) are stored strictly on your device. The developer never receives or accesses your imported projects or save files."
+          ]
+        },
+        {
+          "title": "2. Device Permissions and Minimal Access",
+          "paragraphs": [
+            "Local Network (NSLocalNetworkUsageDescription): Used solely when you explicitly open Wi-Fi LAN Transfer to accept local archive uploads from your computer browser over your own Wi-Fi network. The local receiver stops immediately when you dismiss the transfer sheet and never routes data through external or developer servers.",
+            "System File & Photo Pickers (UIDocumentPicker / PhotosPicker): Access is strictly limited to the specific archive, folder, save file, or cover image you manually choose. RPG Player does not request full Photo Library access, Camera, Microphone, Location, or Contacts permissions.",
+            "External Controllers (GameController framework): Button inputs from paired Bluetooth controllers are processed strictly locally to control the active project."
+          ]
+        },
+        {
+          "title": "3. Paid App Purchase and Apple Transaction Reports",
+          "paragraphs": [
+            "RPG Player is distributed as a one-time paid download on the Apple App Store with no subscriptions, no in-app paywalls, and no third-party advertisements. All billing and refunds are handled exclusively by Apple App Store; the developer never sees your payment details or Apple Account credentials.",
+            "Apple processes transactions under Apple's Privacy Policy and provides standard App Store Server Notifications V2 (ASSN V2) and aggregated sales reports to the developer (Wang xiaohu). See Apple's Privacy Policy: https://www.apple.com/legal/privacy/."
+          ]
+        },
+        {
+          "title": "4. Version Checks, Native Ratings, and Zero Tracking",
+          "paragraphs": [
+            "When online, RPG Player may query Apple's public iTunes Lookup endpoint (itunes.apple.com/lookup) at most once every 24 hours—or when you manually tap Check for Updates—sending only the app Bundle ID and region code with no personal or location data. After natural usage milestones, the app may invoke Apple's native rating prompt (AppStore.requestReview).",
+            "RPG Player contains zero third-party ad SDKs, zero analytics or telemetry SDKs, and zero cross-app tracking frameworks (NSPrivacyTracking = false), and never sells or shares personal data. Apple may provide anonymized crash diagnostics according to your device settings.",
+            "This privacy policy page is hosted on GitHub Pages with no ads, analytics scripts, or cookies set by us. Standard web server logs are governed by GitHub's privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement."
+          ]
+        },
+        {
+          "title": "5. Data Deletion and Contact",
+          "paragraphs": [
+            "You may delete any imported project, remove save snapshots, or clear the audio decode cache inside the app at any time, revoke Local Network access in iOS Settings, or uninstall RPG Player to erase all local data.",
+            "For privacy questions or technical support, please contact Wang xiaohu via https://ai-topic.cn and reference RPG Player."
+          ]
+        }
+      ]
+    },
+    "zh-Hant": {
+      "label": "繁體中文",
+      "appName": "RPG 播放器 · RPG Player",
+      "title": "隱私權政策",
+      "dateLabel": "生效與更新日期",
+      "developerLabel": "開發者",
+      "supportLabel": "技術支援與隱私聯繫",
+      "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 應用程式「RPG 播放器 · RPG Player」（Bundle ID：com.xiaohuwang.pocketdeck）。本政策依據應用程式實際程式碼資料流撰寫，說明本機離線運行沙盒、獨立存檔與音訊快取、區域網路 Wi-Fi 傳包、系統選取器及 App Store 交易處理。",
+      "summary": "RPG 播放器是一款 100% 於裝置本機離線運行的 HTML5 與互動 RPG 工程容器，無需註冊或登入帳號。你匯入的專案包、自訂封面、操控配置、存檔快照與日誌皆僅儲存於裝置本機，絕不上傳至開發者伺服器。零廣告、零第三方分析 SDK、零跨 App 追蹤。",
+      "sections": [
+        {
+          "title": "1. 本機離線運行與裝置端儲存",
+          "paragraphs": [
+            "RPG 播放器透過本機迴路位址（127.0.0.1）輕量 HTTP 服務與系統 WKWebView 離線執行本機 HTML5、RPG Maker MV/MZ、TyranoScript、Twine、Godot Web 等專案，並為每個專案配置獨立 WKWebsiteDataStore 以隔離本機存檔。",
+            "所有匯入檔案、自訂封面、虛擬手把配置、存檔快照及即時 Ogg 音訊解碼快取皆僅保留於裝置本機，開發者無法存取你的任何專案與存檔。"
+          ]
+        },
+        {
+          "title": "2. 裝置權限與最小化存取",
+          "paragraphs": [
+            "區域網路權限（NSLocalNetworkUsageDescription）：僅於你主動開啟「區域網路 Wi-Fi 傳包」時在本機網路接收電腦瀏覽器傳入的壓縮包，關閉頁面後立即停止，不經外部伺服器。",
+            "檔案與相片選取器（UIDocumentPicker / PhotosPicker）：僅讀取你明確點選的單一專案包、存檔或封面圖片；本應用不請求完整相簿、相機、麥克風、定位或聯絡人權限。"
+          ]
+        },
+        {
+          "title": "3. App Store 買斷與交易通知",
+          "paragraphs": [
+            "RPG 播放器採 App Store 一次性付費買斷模式，無訂閱、無內購付費牆與廣告。付款與退款皆由 Apple 獨家處理，並依 Apple 隱私權政策向開發者提供標準交易通知（ASSN V2）及彙總銷售報告（https://www.apple.com/legal/privacy/）。"
+          ]
+        },
+        {
+          "title": "4. 版本檢查、原生評分與零追蹤",
+          "paragraphs": [
+            "裝置連網時至多每 24 小時（或手動檢查更新時）向 Apple 公開介面（itunes.apple.com/lookup）查詢版本號，僅傳送 Bundle ID 與地區代碼。本應用宣告 NSPrivacyTracking = false，零追蹤、零廣告。",
+            "本網頁託管於 GitHub Pages，伺服器日誌依 GitHub 隱私聲明處理（https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement）。"
+          ]
+        },
+        {
+          "title": "5. 資料刪除與聯絡方式",
+          "paragraphs": [
+            "你可隨時於應用內刪除專案、存檔或音訊快取，或直接解除安裝應用程式清除全部本機資料。技術支援與隱私聯繫請見：https://ai-topic.cn。"
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "label": "日本語",
+      "appName": "RPG プレイヤー · RPG Player",
+      "title": "プライバシーポリシー",
+      "dateLabel": "発効・更新日",
+      "developerLabel": "開発者",
+      "supportLabel": "サポートおよびお問い合わせ",
+      "intro": "本ポリシーは Wang xiaohu が提供する iOS / iPadOS アプリ「RPG プレイヤー · RPG Player」（Bundle ID: com.xiaohuwang.pocketdeck）に適用されます。実装されている実際のデータ処理に基づき、オフライン実行環境、ローカル保存、Wi-Fi LAN 転送、システムピッカー、および App Store 決済について説明します。",
+      "summary": "RPG プレイヤーはアカウント登録不要・完全端末内オフラインで動作する HTML5 / RPG プロジェクト実行コンテナです。取り込んだアーカイブ、カスタムカバー、コントローラー配置、セーブスナップショット、ログはすべて端末内のみに保存され、開発者サーバーへ送信されることはありません。広告・外部解析 SDK・トラッキングは一切ありません。",
+      "sections": [
+        {
+          "title": "1. 端末内オフライン実行とローカル保存",
+          "paragraphs": [
+            "RPG プレイヤーは端末内のループバック HTTP サーバー（127.0.0.1）と WKWebView により、ローカルの HTML5、RPG Maker MV/MZ、TyranoScript、Twine、Godot Web プロジェクトをオフライン実行し、プロジェクトごとに独立した WKWebsiteDataStore でセーブデータを分離保存します。",
+            "取り込んだファイル、カバー画像、セーブスナップショット、および Ogg 音声デコードキャッシュ（上限約 250 MB）は端末内にのみ保存され、開発者が閲覧・収集することはありません。"
+          ]
+        },
+        {
+          "title": "2. デバイス権限の最小利用",
+          "paragraphs": [
+            "ローカルネットワーク権限（NSLocalNetworkUsageDescription）：ユーザーが「Wi-Fi LAN 転送」を明示的に開始した場合のみ、同一 Wi-Fi 上の PC ブラウザからアーカイブを受信するために使用します。画面を閉じると即座に停止し、外部サーバーを経由しません。",
+            "ファイル・写真ピッカー（UIDocumentPicker / PhotosPicker）：ユーザーが明示的に選択したファイル・フォルダ・カバー画像のみを読み込みます。カメラ・マイク・位置情報・連絡先・写真ライブラリ全体へのアクセスは要求しません。"
+          ]
+        },
+        {
+          "title": "3. App Store 買い切り購入と取引通知",
+          "paragraphs": [
+            "RPG プレイヤーは App Store の買い切り型有料アプリであり、サブスクリプション・アプリ内課金・広告はありません。決済および返金はすべて Apple が処理し、Apple のプライバシーポリシー（https://www.apple.com/legal/privacy/）に基づき開発者へ標準的なサーバー通知（ASSN V2）および売上集計レポートが提供されます。"
+          ]
+        },
+        {
+          "title": "4. 更新確認・ネイティブ評価・トラッキングなし",
+          "paragraphs": [
+            "オンライン時、24 時間に最大 1 回または手動確認時に Apple の公開 API（itunes.apple.com/lookup）へ Bundle ID と地域コードのみを送信して最新バージョンを確認する場合があります。外部広告・解析 SDK は一切含まず（NSPrivacyTracking = false）、個人データの販売・共有は行いません。",
+            "本ページは GitHub Pages で公開されており、アクセスログは GitHub プライバシーステートメント（https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement）に従います。"
+          ]
+        },
+        {
+          "title": "5. データの削除およびお問い合わせ",
+          "paragraphs": [
+            "アプリ内からいつでもプロジェクト・セーブ・音声キャッシュを削除でき、アプリをアンインストールすることで全ローカルデータを消去できます。お問い合わせは https://ai-topic.cn より Wang xiaohu までご連絡ください。"
+          ]
+        }
+      ]
+    }
+  }
+}

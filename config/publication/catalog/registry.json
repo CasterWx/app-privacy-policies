@@ -72,6 +72,12 @@
       "name": "食签 · ChopPass",
       "source": "content/mobile/apps/legal/privacy/c4b8e2f910a7d365/policy.json",
       "publicPath": "documents/mobile/apps/legal/privacy/c4b8e2f910a7d365"
+    },
+    {
+      "slug": "rpg-player",
+      "name": "RPG 播放器 · RPG Player",
+      "source": "content/mobile/apps/legal/privacy/8f4c2b91d7e305a6/policy.json",
+      "publicPath": "documents/mobile/apps/legal/privacy/8f4c2b91d7e305a6"
     }
   ]
 }
