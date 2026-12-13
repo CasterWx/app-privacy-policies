@@ -8,18 +8,18 @@
   "languages": {
     "zh-Hans": {
       "label": "简体中文",
-      "appName": "RPG 播放器 · RPG Player",
+      "appName": "RPG Player - 本地 RPG 与互动游戏运行器",
       "title": "隐私政策",
       "dateLabel": "生效与更新日期",
       "developerLabel": "开发者",
       "supportLabel": "技术支持与隐私联系",
-      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 应用「RPG 播放器 · RPG Player」（Bundle ID：com.xiaohuwang.pocketdeck）。本政策严格基于应用实际代码数据流撰写，如实说明本地 HTML5/RPG 工程沙盒运行、独立存档与音频缓存、局域网 Wi-Fi 传包、系统文件与相册选择器、App Store 买断交易以及你的数据控制权。",
-      "summary": "RPG 播放器是一款 100% 端侧本地运行的 HTML5 与互动 RPG 工程运行容器，无需注册或登录账号。你导入的项目包、自定义封面、操控布局、独立存档快照及日志数据全部仅保存在你的设备本地沙盒中，绝不上传至开发者服务器。应用无广告、无第三方统计分析 SDK、无跨应用追踪。",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 应用「RPG Player - 本地 RPG 与互动游戏运行器」（Bundle ID：com.xiaohuwang.pocketdeck）。本政策严格基于应用实际代码数据流撰写，如实说明本地 HTML5/RPG 工程沙盒运行、独立存档与音频缓存、局域网 Wi-Fi 传包、系统文件与相册选择器、App Store 买断交易以及你的数据控制权。",
+      "summary": "RPG Player 是一款 100% 端侧本地运行的 HTML5 与互动 RPG 工程运行容器，无需注册或登录账号。你导入的项目包、自定义封面、操控布局、独立存档快照及日志数据全部仅保存在你的设备本地沙盒中，绝不上传至开发者服务器。应用无广告、无第三方统计分析 SDK、无跨应用追踪。",
       "sections": [
         {
           "title": "1. 本地离线运行与端侧存储",
           "paragraphs": [
-            "RPG 播放器通过本机回环地址（127.0.0.1）上的轻量本地 HTTP 服务与系统 WKWebView 为你导入的本地 HTML5、RPG Maker MV/MZ、TyranoScript、Twine、Godot Web 等项目提供离线运行环境，并按项目分配独立的 WKWebsiteDataStore 沙盒以隔离 localStorage 与 IndexedDB 进度。",
+            "RPG Player 通过本机回环地址（127.0.0.1）上的轻量本地 HTTP 服务与系统 WKWebView 为你导入的本地 HTML5、RPG Maker MV/MZ、WebGAL、TyranoScript、Twine、Godot Web 等项目提供离线运行环境，并按项目分配独立的 WKWebsiteDataStore 沙盒以隔离 localStorage 与 IndexedDB 进度。",
             "你导入的工程文件、自定义封面图片、虚拟手柄布局、存档快照（.pdsave.json）以及实时 Ogg 音频解码缓存（上限约 250 MB，位于系统缓存目录）均仅保存在设备本地存储中，开发者无法访问或收集你的任何项目内容与存档。"
           ]
         },
@@ -34,7 +34,7 @@
         {
           "title": "3. 应用付费买断与 Apple 交易报告",
           "paragraphs": [
-            "RPG 播放器采用 App Store 一次性付费买断方式分发，应用内无订阅、无内购付费墙、无第三方广告。所有购买结算与退款均由 Apple App Store 独家处理，开发者不会接触你的银行卡或 Apple 账户凭据。",
+            "RPG Player 采用 App Store 一次性付费买断方式分发，应用内无订阅、无内购付费墙、无第三方广告。所有购买结算与退款均由 Apple App Store 独家处理，开发者不会接触你的银行卡或 Apple 账户凭据。",
             "Apple 依据其隐私政策处理交易，并向开发者（Wang xiaohu）提供标准的 App Store 交易通知（ASSN V2）及汇总销售报告。详情请参阅 Apple 隐私政策：https://www.apple.com/legal/privacy/。"
           ]
         },
@@ -42,7 +42,7 @@
           "title": "4. 版本更新检测、原生评分与零追踪",
           "paragraphs": [
             "在设备联网时，应用至多每 24 小时一次（或由你手动点击「检查更新」时）向 Apple 公开接口（itunes.apple.com/lookup）查询线上版本号，仅传递 Bundle ID 与地区代码，不包含个人身份或位置信息。达成自然使用里程碑后，应用可能调用 Apple 原生评分弹窗（AppStore.requestReview）。",
-            "RPG 播放器不集成任何第三方广告 SDK、统计埋点或跨应用追踪框架（隐私清单声明 NSPrivacyTracking = false），绝不出售或共享你的个人数据。Apple 可能依据你的设备诊断设置向开发者提供匿名汇总的崩溃日志。",
+            "RPG Player 不集成任何第三方广告 SDK、统计埋点或跨应用追踪框架（隐私清单声明 NSPrivacyTracking = false），绝不出售或共享你的个人数据。Apple 可能依据你的设备诊断设置向开发者提供匿名汇总的崩溃日志。",
             "本隐私政策网页托管于 GitHub Pages，不含广告、统计脚本或我们设置的 Cookie；访问网页时的基础服务器日志由 GitHub 隐私声明管辖：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
           ]
         },
@@ -68,7 +68,7 @@
         {
           "title": "1. On-Device Offline Runtime and Local Storage",
           "paragraphs": [
-            "RPG Player hosts local HTML5, RPG Maker MV/MZ, TyranoScript, Twine, and Godot Web projects via an embedded loopback HTTP server (127.0.0.1) inside WKWebView, assigning each project an isolated WKWebsiteDataStore to keep localStorage and IndexedDB progress separated on-device.",
+            "RPG Player hosts local HTML5, RPG Maker MV/MZ, WebGAL, TyranoScript, Twine, and Godot Web projects via an embedded loopback HTTP server (127.0.0.1) inside WKWebView, assigning each project an isolated WKWebsiteDataStore to keep localStorage and IndexedDB progress separated on-device.",
             "All imported project archives, custom cover art, virtual controller layouts, save snapshots (.pdsave.json), and local audio decode caches (capped at ~250 MB in the system Caches folder) are stored strictly on your device. The developer never receives or accesses your imported projects or save files."
           ]
         },
@@ -106,18 +106,18 @@
     },
     "zh-Hant": {
       "label": "繁體中文",
-      "appName": "RPG 播放器 · RPG Player",
+      "appName": "RPG Player",
       "title": "隱私權政策",
       "dateLabel": "生效與更新日期",
       "developerLabel": "開發者",
       "supportLabel": "技術支援與隱私聯繫",
-      "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 應用程式「RPG 播放器 · RPG Player」（Bundle ID：com.xiaohuwang.pocketdeck）。本政策依據應用程式實際程式碼資料流撰寫，說明本機離線運行沙盒、獨立存檔與音訊快取、區域網路 Wi-Fi 傳包、系統選取器及 App Store 交易處理。",
-      "summary": "RPG 播放器是一款 100% 於裝置本機離線運行的 HTML5 與互動 RPG 工程容器，無需註冊或登入帳號。你匯入的專案包、自訂封面、操控配置、存檔快照與日誌皆僅儲存於裝置本機，絕不上傳至開發者伺服器。零廣告、零第三方分析 SDK、零跨 App 追蹤。",
+      "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 應用程式「RPG Player」（Bundle ID：com.xiaohuwang.pocketdeck）。本政策依據應用程式實際程式碼資料流撰寫，說明本機離線運行沙盒、獨立存檔與音訊快取、區域網路 Wi-Fi 傳包、系統選取器及 App Store 交易處理。",
+      "summary": "RPG Player 是一款 100% 於裝置本機離線運行的 HTML5 與互動 RPG 工程容器，無需註冊或登入帳號。你匯入的專案包、自訂封面、操控配置、存檔快照與日誌皆僅儲存於裝置本機，絕不上傳至開發者伺服器。零廣告、零第三方分析 SDK、零跨 App 追蹤。",
       "sections": [
         {
           "title": "1. 本機離線運行與裝置端儲存",
           "paragraphs": [
-            "RPG 播放器透過本機迴路位址（127.0.0.1）輕量 HTTP 服務與系統 WKWebView 離線執行本機 HTML5、RPG Maker MV/MZ、TyranoScript、Twine、Godot Web 等專案，並為每個專案配置獨立 WKWebsiteDataStore 以隔離本機存檔。",
+            "RPG Player 透過本機迴路位址（127.0.0.1）輕量 HTTP 服務與系統 WKWebView 離線執行本機 HTML5、RPG Maker MV/MZ、WebGAL、TyranoScript、Twine、Godot Web 等專案，並為每個專案配置獨立 WKWebsiteDataStore 以隔離本機存檔。",
             "所有匯入檔案、自訂封面、虛擬手把配置、存檔快照及即時 Ogg 音訊解碼快取皆僅保留於裝置本機，開發者無法存取你的任何專案與存檔。"
           ]
         },
@@ -131,7 +131,7 @@
         {
           "title": "3. App Store 買斷與交易通知",
           "paragraphs": [
-            "RPG 播放器採 App Store 一次性付費買斷模式，無訂閱、無內購付費牆與廣告。付款與退款皆由 Apple 獨家處理，並依 Apple 隱私權政策向開發者提供標準交易通知（ASSN V2）及彙總銷售報告（https://www.apple.com/legal/privacy/）。"
+            "RPG Player 採 App Store 一次性付費買斷模式，無訂閱、無內購付費牆與廣告。付款與退款皆由 Apple 獨家處理，並依 Apple 隱私權政策向開發者提供標準交易通知（ASSN V2）及彙總銷售報告（https://www.apple.com/legal/privacy/）。"
           ]
         },
         {
@@ -151,18 +151,18 @@
     },
     "ja": {
       "label": "日本語",
-      "appName": "RPG プレイヤー · RPG Player",
+      "appName": "RPG Player",
       "title": "プライバシーポリシー",
       "dateLabel": "発効・更新日",
       "developerLabel": "開発者",
       "supportLabel": "サポートおよびお問い合わせ",
-      "intro": "本ポリシーは Wang xiaohu が提供する iOS / iPadOS アプリ「RPG プレイヤー · RPG Player」（Bundle ID: com.xiaohuwang.pocketdeck）に適用されます。実装されている実際のデータ処理に基づき、オフライン実行環境、ローカル保存、Wi-Fi LAN 転送、システムピッカー、および App Store 決済について説明します。",
-      "summary": "RPG プレイヤーはアカウント登録不要・完全端末内オフラインで動作する HTML5 / RPG プロジェクト実行コンテナです。取り込んだアーカイブ、カスタムカバー、コントローラー配置、セーブスナップショット、ログはすべて端末内のみに保存され、開発者サーバーへ送信されることはありません。広告・外部解析 SDK・トラッキングは一切ありません。",
+      "intro": "本ポリシーは Wang xiaohu が提供する iOS / iPadOS アプリ「RPG Player」（Bundle ID: com.xiaohuwang.pocketdeck）に適用されます。実装されている実際のデータ処理に基づき、オフライン実行環境、ローカル保存、Wi-Fi LAN 転送、システムピッカー、および App Store 決済について説明します。",
+      "summary": "RPG Player はアカウント登録不要・完全端末内オフラインで動作する HTML5 / RPG プロジェクト実行コンテナです。取り込んだアーカイブ、カスタムカバー、コントローラー配置、セーブスナップショット、ログはすべて端末内のみに保存され、開発者サーバーへ送信されることはありません。広告・外部解析 SDK・トラッキングは一切ありません。",
       "sections": [
         {
           "title": "1. 端末内オフライン実行とローカル保存",
           "paragraphs": [
-            "RPG プレイヤーは端末内のループバック HTTP サーバー（127.0.0.1）と WKWebView により、ローカルの HTML5、RPG Maker MV/MZ、TyranoScript、Twine、Godot Web プロジェクトをオフライン実行し、プロジェクトごとに独立した WKWebsiteDataStore でセーブデータを分離保存します。",
+            "RPG Player は端末内のループバック HTTP サーバー（127.0.0.1）と WKWebView により、ローカルの HTML5、RPG Maker MV/MZ、WebGAL、TyranoScript、Twine、Godot Web プロジェクトをオフライン実行し、プロジェクトごとに独立した WKWebsiteDataStore でセーブデータを分離保存します。",
             "取り込んだファイル、カバー画像、セーブスナップショット、および Ogg 音声デコードキャッシュ（上限約 250 MB）は端末内にのみ保存され、開発者が閲覧・収集することはありません。"
           ]
         },
@@ -176,7 +176,7 @@
         {
           "title": "3. App Store 買い切り購入と取引通知",
           "paragraphs": [
-            "RPG プレイヤーは App Store の買い切り型有料アプリであり、サブスクリプション・アプリ内課金・広告はありません。決済および返金はすべて Apple が処理し、Apple のプライバシーポリシー（https://www.apple.com/legal/privacy/）に基づき開発者へ標準的なサーバー通知（ASSN V2）および売上集計レポートが提供されます。"
+            "RPG Player は App Store の買い切り型有料アプリであり、サブスクリプション・アプリ内課金・広告はありません。決済および返金はすべて Apple が処理し、Apple のプライバシーポリシー（https://www.apple.com/legal/privacy/）に基づき開発者へ標準的なサーバー通知（ASSN V2）および売上集計レポートが提供されます。"
           ]
         },
         {
