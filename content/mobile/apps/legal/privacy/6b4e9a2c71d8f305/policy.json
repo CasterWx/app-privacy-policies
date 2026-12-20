@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "hearthstead",
+  "effectiveDate": "2026-12-21",
+  "developer": "Wang xiaohu",
+  "supportUrl": "https://ai-topic.cn",
+  "defaultLanguage": "zh-Hans",
+  "languages": {
+    "zh-Hans": {
+      "label": "简体中文",
+      "appName": "炉火拓荒",
+      "title": "隐私政策",
+      "dateLabel": "生效与更新日期",
+      "developerLabel": "开发者",
+      "supportLabel": "技术支持与隐私联系",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 离线单机像素拓荒 RPG 游戏「炉火拓荒」（Hearthstead，Bundle ID：com.xiaohuwang.hearthstead）。本政策严格依据游戏实际代码数据流撰写，如实说明端侧本地存档与零追踪原则。",
+      "summary": "「炉火拓荒」是一款 100% 离线运行的单机像素村庄建造与动作肉鸽游戏。无需注册账号或联网登录，不连接开发者服务器，无广告、无第三方统计分析 SDK、无跨应用追踪。你的全部游戏存档、村庄布局、村民与主角装扮进度及音效/震动偏好均仅保存在你的设备本地沙盒中。",
+      "sections": [
+        {
+          "title": "1. 纯离线运行与设备端本地存档",
+          "paragraphs": [
+            "「炉火拓荒」的全部美术素材、原创音效、大世界地图与游戏逻辑均内置打包于本地安装包中，无需网络连接即可完整游玩全部内容。",
+            "游戏仅在你的设备应用沙盒内写入本地存档文件（JSON 格式），用于保存你的村庄建筑、工坊与物资储备、已营救村民、主角等级/换装/武器/祝福、探索迷雾与编年史记录、以及音乐/震屏/触觉反馈开关偏好。开发者无法读取、访问或上传这些本地存档数据。"
+          ]
+        },
+        {
+          "title": "2. 零敏感设备权限与零追踪",
+          "paragraphs": [
+            "本游戏不申请相机、麦克风、相册、定位、通讯录、日历、健康数据或蓝牙等任何敏感系统权限。",
+            "本游戏不集成任何第三方广告、统计埋点或跨应用追踪框架（应用内置隐私清单声明 NSPrivacyTracking = false），绝不收集、出售或向第三方共享你的个人数据。"
+          ]
+        },
+        {
+          "title": "3. Apple 平台分发与本页面托管",
+          "paragraphs": [
+            "应用的下载分发及你在系统设置中主动开启的匿名崩溃诊断报告均由 Apple 依据其隐私政策处理：https://www.apple.com/legal/privacy/。",
+            "本隐私政策页面托管于 GitHub Pages，不植入任何广告或统计脚本，网页访问时的基础服务器日志由 GitHub 隐私声明管辖：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+          ]
+        },
+        {
+          "title": "4. 数据清除与联系我们",
+          "paragraphs": [
+            "你可随时在游戏标题页通过「重新开始」覆盖重置本地存档，或直接卸载应用以彻底清除设备上的全部本地数据。",
+            "如对本隐私政策有任何疑问或需要技术支持，请访问 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明涉及「炉火拓荒 / Hearthstead」。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "label": "English",
+      "appName": "Hearthstead",
+      "title": "Privacy Policy",
+      "dateLabel": "Effective and updated",
+      "developerLabel": "Developer",
+      "supportLabel": "Support and privacy contact",
+      "intro": "This policy applies to the offline single-player iOS and iPadOS pixel RPG 'Hearthstead' (炉火拓荒, Bundle ID: com.xiaohuwang.hearthstead), developed by Wang xiaohu. It is written strictly from the game's actual codebase and data flows.",
+      "summary": "Hearthstead is a 100% offline single-player 16-bit village-building and action roguelite game. It requires no account or login, connects to no developer servers, and includes zero ads, zero third-party analytics SDKs, and zero cross-app tracking. All save data and audio/haptic preferences remain strictly on your device.",
+      "sections": [
+        {
+          "title": "1. Offline-Only Gameplay and Local Save Storage",
+          "paragraphs": [
+            "All game assets, audio, world maps, and simulation logic are bundled locally inside the app and operate fully without an internet connection.",
+            "The game writes only a local JSON save file inside your device's standard app sandbox to store your settlement buildings, resource inventory, rescued villagers, hero gear/weapons/blessings, fog-of-war exploration progress, chronicle entries, and music/screen-shake/haptics preferences. The developer has no access to this data."
+          ]
+        },
+        {
+          "title": "2. No Sensitive Permissions and Zero Tracking",
+          "paragraphs": [
+            "Hearthstead does not request access to Camera, Microphone, Photos, Location, Contacts, Calendar, Health, or Bluetooth.",
+            "The game contains zero third-party ad networks, analytics SDKs, or cross-app tracking frameworks (NSPrivacyTracking = false) and never collects, sells, or shares personal data."
+          ]
+        },
+        {
+          "title": "3. Apple Platform Distribution and Policy Hosting",
+          "paragraphs": [
+            "App Store distribution and any anonymized crash diagnostics you opt into via iOS settings are handled solely by Apple under Apple's Privacy Policy: https://www.apple.com/legal/privacy/.",
+            "This privacy policy page is hosted on GitHub Pages without analytics or advertising scripts; standard web server access logs are governed by GitHub's privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement."
+          ]
+        },
+        {
+          "title": "4. Data Deletion and Contact",
+          "paragraphs": [
+            "You may reset your local save at any time from the in-game title screen or uninstall the app to permanently remove all local data.",
+            "For privacy questions or support, please visit https://ai-topic.cn to contact Wang xiaohu and reference 'Hearthstead'."
+          ]
+        }
+      ]
+    },
+    "zh-Hant": {
+      "label": "繁體中文",
+      "appName": "爐火拓荒",
+      "title": "隱私權政策",
+      "dateLabel": "生效與更新日期",
+      "developerLabel": "開發者",
+      "supportLabel": "技術支援與隱私聯繫",
+      "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 離線單機像素拓荒 RPG「爐火拓荒」（Hearthstead，Bundle ID：com.xiaohuwang.hearthstead），嚴格依據實際程式碼資料流撰寫。",
+      "summary": "「爐火拓荒」是一款 100% 離線運行的單機像素村莊建造與動作肉鴿遊戲，無需註冊登入，不連線開發者伺服器，零廣告、零第三方統計 SDK、零跨 App 追蹤。所有存檔進度與偏好設定皆僅保存在裝置本機沙盒中。",
+      "sections": [
+        {
+          "title": "1. 純離線運行與本機存檔",
+          "paragraphs": [
+            "遊戲所有素材、音效與世界模擬皆內建於本機，無須連網即可完整遊玩。遊戲僅於裝置沙盒寫入本機 JSON 存檔以保存村莊建築、資源、村民、主角換裝與兵器進度及音效/震動設定，開發者無法存取或上傳。"
+          ]
+        },
+        {
+          "title": "2. 零敏感權限與零追蹤",
+          "paragraphs": [
+            "本遊戲不申請相機、麥克風、相簿、定位、聯絡人、健康或藍牙等敏感權限，不整合任何第三方廣告或追蹤框架（NSPrivacyTracking = false），亦不蒐集或分享個人資料。"
+          ]
+        },
+        {
+          "title": "3. 資料刪除與聯繫方式",
+          "paragraphs": [
+            "您可隨時於遊戲標題頁重置存檔，或移除應用程式以徹底刪除全部本機資料。若有疑問請透過 https://ai-topic.cn 聯繫開發者 Wang xiaohu（註明 Hearthstead）。"
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "label": "日本語",
+      "appName": "炉火開拓",
+      "title": "プライバシーポリシー",
+      "dateLabel": "発効・更新日",
+      "developerLabel": "開発者",
+      "supportLabel": "サポートおよびお問い合わせ",
+      "intro": "本プライバシーポリシーは、Wang xiaohu が提供する iOS / iPadOS 向けオフライン専用ピクセルRPG「炉火開拓」（Hearthstead、Bundle ID：com.xiaohuwang.hearthstead）に適用されます。",
+      "summary": "「炉火開拓」は完全オフラインで動作するシングルプレイ専用ゲームです。アカウント登録やログインは不要で、開発者サーバーへの通信、広告、第三者アナリティクスSDK、クロスアプリ追跡は一切行いません。すべてのセーブデータと設定はお使いの端末内のみに保存されます。",
+      "sections": [
+        {
+          "title": "1. 完全オフライン動作と端末内セーブデータ",
+          "paragraphs": [
+            "ゲームの素材・音声・ワールドデータはすべてアプリ内に同梱されており、インターネット接続なしでプレイできます。村の建築物、資源、村民、装備・武器、設定などのセーブデータ（JSON形式）は端末内のアプリサンドボックスのみに保存され、開発者が取得・閲覧することはありません。"
+          ]
+        },
+        {
+          "title": "2. 機密権限の不要求およびトラッキングなし",
+          "paragraphs": [
+            "カメラ、マイク、写真、位置情報、連絡先、ヘルスケア、Bluetoothなどの機密権限は一切要求しません。また広告SDKや追跡フレームワークは組み込んでおらず（NSPrivacyTracking = false）、個人情報を収集・販売・共有することはありません。"
+          ]
+        },
+        {
+          "title": "3. データ削除とお問い合わせ",
+          "paragraphs": [
+            "セーブデータはタイトル画面の「最初から」またはアプリ削除により完全に消去できます。お問い合わせは https://ai-topic.cn まで「Hearthstead」と明記のうえご連絡ください。"
+          ]
+        }
+      ]
+    }
+  }
+}

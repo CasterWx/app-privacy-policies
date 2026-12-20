@@ -102,6 +102,12 @@
       "name": "铁砧参谋 · IronAnvil",
       "source": "content/mobile/apps/legal/privacy/5c8e2a74d1b9603f/policy.json",
       "publicPath": "documents/mobile/apps/legal/privacy/5c8e2a74d1b9603f"
+    },
+    {
+      "slug": "hearthstead",
+      "name": "炉火拓荒 · Hearthstead",
+      "source": "content/mobile/apps/legal/privacy/6b4e9a2c71d8f305/policy.json",
+      "publicPath": "documents/mobile/apps/legal/privacy/6b4e9a2c71d8f305"
     }
   ]
 }
