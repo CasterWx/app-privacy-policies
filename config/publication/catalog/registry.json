@@ -96,6 +96,12 @@
       "name": "靖康元年 · Jingkang 1126",
       "source": "content/mobile/apps/legal/privacy/4c9a7e2f81b5d306/policy.json",
       "publicPath": "documents/mobile/apps/legal/privacy/4c9a7e2f81b5d306"
+    },
+    {
+      "slug": "ironanvil",
+      "name": "铁砧参谋 · IronAnvil",
+      "source": "content/mobile/apps/legal/privacy/5c8e2a74d1b9603f/policy.json",
+      "publicPath": "documents/mobile/apps/legal/privacy/5c8e2a74d1b9603f"
     }
   ]
 }
