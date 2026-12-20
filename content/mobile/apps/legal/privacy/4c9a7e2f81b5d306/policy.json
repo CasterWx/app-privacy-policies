@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "slug": "jingkang-1126",
+  "effectiveDate": "2026-12-21",
+  "developer": "Wang xiaohu",
+  "supportUrl": "https://ai-topic.cn",
+  "defaultLanguage": "zh-Hans",
+  "languages": {
+    "zh-Hans": {
+      "label": "简体中文",
+      "appName": "靖康元年",
+      "title": "隐私政策",
+      "dateLabel": "生效与更新日期",
+      "developerLabel": "开发者",
+      "supportLabel": "技术支持与隐私联系",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 单机历史策略游戏「靖康元年」（Bundle ID：com.xiaohuwang.jingkang1126）。本政策严格依据应用实际代码数据流撰写，如实说明纯本地离线运行、存档与偏好存储、零权限申请、App Store / TestFlight 分发以及你的数据控制权。",
+      "summary": "「靖康元年」是一款 100% 纯本地离线运行的单机策略游戏，无需注册或登录账号，也不连接任何开发者服务器。你的自动存档、三档手动存档、传国玉玺多周目继承记录以及音画与触觉设置全部仅保存于设备本地沙盒内。应用无广告、无第三方统计分析 SDK、无跨应用追踪。",
+      "sections": [
+        {
+          "title": "1. 纯本地离线运行与端侧存储",
+          "paragraphs": [
+            "「靖康元年」的全部历史剧本、3D 东亚舆图、3D 活态城池与 3D 沙场引擎、手绘美术立绘及古风音频均内置于应用本地，无需网络连接即可完整游玩。",
+            "应用仅在设备本地沙盒目录（user://）中保存自动存档（jingkang_save.json）、三档手动存档（jingkang_slot_1.json 至 jingkang_slot_3.json）、多周目传国玉玺与历史评分记录（meta_seal.json）及音画/镜头/触觉偏好设置（settings.json）。开发者无法访问、收集或上传这些本地文件。"
+          ]
+        },
+        {
+          "title": "2. 零敏感设备权限与零追踪",
+          "paragraphs": [
+            "本应用不申请相机、麦克风、相册读取、精准或粗略定位、通讯录、日历、健康数据或蓝牙等任何敏感系统权限。",
+            "本应用不集成任何第三方广告网络、行为分析埋点或跨应用追踪框架（应用内置隐私清单声明 NSPrivacyTracking = false），绝不出售或向第三方共享你的个人数据。"
+          ]
+        },
+        {
+          "title": "3. App Store / TestFlight 分发与系统诊断",
+          "paragraphs": [
+            "本应用通过 Apple App Store 及 TestFlight 分发。与下载、安装、测试分发或后续可能产生的 App Store 交易及退款均由 Apple 独家处理，开发者不会接触你的 Apple 账户凭据或支付信息。",
+            "Apple 依据其隐私政策处理相关服务，并可能在你的设备诊断与用量设置允许的情况下，向开发者提供匿名汇总的崩溃日志及标准销售/下载汇总报告。详情请参阅 Apple 隐私政策：https://www.apple.com/legal/privacy/。",
+            "本隐私政策网页托管于 GitHub Pages，不含广告、统计脚本或我们设置的 Cookie；访问网页时的基础服务器日志由 GitHub 隐私声明管辖：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+          ]
+        },
+        {
+          "title": "4. 数据删除与联系我们",
+          "paragraphs": [
+            "你可随时在游戏内的「菜单 / 存档与礼乐」中覆写任意手动存档槽位，或通过卸载应用彻底清除设备上的全部本地存档、玉玺传承记录与偏好设置。",
+            "如对本隐私政策有任何疑问或需要技术支持，请通过技术支持网址 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明涉及「靖康元年」。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "label": "English",
+      "appName": "Jingkang 1126",
+      "title": "Privacy Policy",
+      "dateLabel": "Effective and updated",
+      "developerLabel": "Developer",
+      "supportLabel": "Support and privacy contact",
+      "intro": "This policy applies to the iOS and iPadOS offline historical strategy game 'Jingkang 1126' (靖康元年, Bundle ID: com.xiaohuwang.jingkang1126), developed by Wang xiaohu. Written strictly from the app's actual codebase and data flows, it explains on-device offline storage, zero tracking, and Apple distribution disclosures.",
+      "summary": "Jingkang 1126 is a 100% on-device offline single-player historical strategy game requiring no account or sign-in and connecting to no developer servers. All autosaves, manual save slots, multi-playthrough Imperial Seal records, and audio/camera/haptics preferences stay exclusively inside your device sandbox. Zero ads, zero analytics SDKs, and zero cross-app tracking.",
+      "sections": [
+        {
+          "title": "1. 100% Offline Gameplay and On-Device Storage",
+          "paragraphs": [
+            "All historical campaigns, 3D East Asia map, 3D living cities, 3D siege/field/naval battle engines, artwork, and audio are bundled locally inside the app and run completely offline.",
+            "The app stores only local files inside the app's device sandbox (user://): autosave (jingkang_save.json), three manual save slots (jingkang_slot_1.json through jingkang_slot_3.json), multi-playthrough Imperial Seal records (meta_seal.json), and audio/graphics/camera/haptics settings (settings.json). The developer cannot view, collect, or access these files."
+          ]
+        },
+        {
+          "title": "2. No Sensitive Device Permissions and Zero Tracking",
+          "paragraphs": [
+            "The app does not request access to Camera, Microphone, Photo Library, Location, Contacts, Calendar, Health data, or Bluetooth.",
+            "The app embeds zero third-party ad networks, telemetry/analytics SDKs, or cross-app tracking frameworks (NSPrivacyTracking = false) and never sells or shares personal data."
+          ]
+        },
+        {
+          "title": "3. App Store / TestFlight Distribution and Diagnostics",
+          "paragraphs": [
+            "Distribution via Apple App Store and TestFlight is handled exclusively by Apple under Apple's Privacy Policy (https://www.apple.com/legal/privacy/). Apple may provide anonymized crash diagnostics (depending on your iOS settings) and aggregated store reports to the developer (Wang xiaohu).",
+            "This privacy policy page is hosted on GitHub Pages with no ads, analytics scripts, or cookies set by us. Standard web server logs are governed by GitHub's privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement."
+          ]
+        },
+        {
+          "title": "4. Data Deletion and Contact",
+          "paragraphs": [
+            "You can overwrite manual save slots in the in-game Menu at any time, or uninstall the app to permanently remove all local saves, Imperial Seal progress, and preferences from your device.",
+            "For privacy questions or technical support, please contact Wang xiaohu via https://ai-topic.cn and reference 'Jingkang 1126' (靖康元年)."
+          ]
+        }
+      ]
+    },
+    "zh-Hant": {
+      "label": "繁體中文",
+      "appName": "靖康元年",
+      "title": "隱私權政策",
+      "dateLabel": "生效與更新日期",
+      "developerLabel": "開發者",
+      "supportLabel": "技術支援與隱私聯繫",
+      "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 單機歷史策略遊戲「靖康元年」（Bundle ID：com.xiaohuwang.jingkang1126），嚴格依據實際程式碼資料流撰寫。",
+      "summary": "「靖康元年」是一款 100% 純本機離線運行的單機歷史策略遊戲，無需註冊登入，亦無開發者伺服器。所有自動與手動存檔、傳國玉璽多周目傳承紀錄及音畫與觸覺設定均僅保存於裝置本機沙盒內。零廣告、零第三方分析 SDK、零跨 App 追蹤。",
+      "sections": [
+        {
+          "title": "1. 純本機離線運行與裝置端儲存",
+          "paragraphs": [
+            "遊戲全部歷史劇本、3D 輿圖與活態城池、3D 沙場引擎、美術立繪與古風音效均內建於本機。自動存檔（jingkang_save.json）、三檔手動存檔（jingkang_slot_1.json 至 jingkang_slot_3.json）、傳國玉璽紀錄（meta_seal.json）與音畫鏡頭偏好（settings.json）皆僅儲存於裝置本機沙盒中，開發者無法存取或上傳。"
+          ]
+        },
+        {
+          "title": "2. 零敏感權限與零追蹤",
+          "paragraphs": [
+            "本應用不請求相機、麥克風、相簿、定位、聯絡人或健康等任何敏感裝置權限，未整合第三方廣告或統計 SDK（NSPrivacyTracking = false），絕不出售或共享個人資料。"
+          ]
+        },
+        {
+          "title": "3. App Store / TestFlight 分發與網頁託管",
+          "paragraphs": [
+            "App Store 與 TestFlight 分發依 Apple 隱私權政策處理（https://www.apple.com/legal/privacy/）。本政策頁面託管於 GitHub Pages，伺服器日誌依 GitHub 隱私聲明管轄（https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement）。"
+          ]
+        },
+        {
+          "title": "4. 資料刪除與聯絡方式",
+          "paragraphs": [
+            "你可隨時於遊戲內覆寫存檔，或透過解除安裝應用徹底清除全部本機資料。如需技術支援，請至 https://ai-topic.cn 聯繫開發者 Wang xiaohu，並註明「靖康元年」。"
+          ]
+        }
+      ]
+    }
+  }
+}

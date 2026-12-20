@@ -90,6 +90,12 @@
       "name": "汉末问鼎 · Hanmo Wending",
       "source": "content/mobile/apps/legal/privacy/9a5d3e7c2b1f4806/policy.json",
       "publicPath": "documents/mobile/apps/legal/privacy/9a5d3e7c2b1f4806"
+    },
+    {
+      "slug": "jingkang-1126",
+      "name": "靖康元年 · Jingkang 1126",
+      "source": "content/mobile/apps/legal/privacy/4c9a7e2f81b5d306/policy.json",
+      "publicPath": "documents/mobile/apps/legal/privacy/4c9a7e2f81b5d306"
     }
   ]
 }
