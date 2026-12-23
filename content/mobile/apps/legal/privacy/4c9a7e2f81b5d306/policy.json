@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "slug": "jingkang-1126",
-  "effectiveDate": "2026-12-21",
+  "effectiveDate": "2026-12-24",
   "developer": "Wang xiaohu",
   "supportUrl": "https://ai-topic.cn",
   "defaultLanguage": "zh-Hans",
@@ -13,36 +13,36 @@
       "dateLabel": "生效与更新日期",
       "developerLabel": "开发者",
       "supportLabel": "技术支持与隐私联系",
-      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 单机历史策略游戏「靖康元年」（Bundle ID：com.xiaohuwang.jingkang1126）。本政策严格依据应用实际代码数据流撰写，如实说明纯本地离线运行、存档与偏好存储、零权限申请、App Store / TestFlight 分发以及你的数据控制权。",
-      "summary": "「靖康元年」是一款 100% 纯本地离线运行的单机策略游戏，无需注册或登录账号，也不连接任何开发者服务器。你的自动存档、三档手动存档、传国玉玺多周目继承记录以及音画与触觉设置全部仅保存于设备本地沙盒内。应用无广告、无第三方统计分析 SDK、无跨应用追踪。",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 单机历史策略游戏「靖康元年」（Bundle ID：com.xiaohuwang.jingkang1126）。本政策严格依据应用实际代码数据流撰写，如实说明本地离线存档、StoreKit 2 一次性买断、Game Center 成就排行、版本更新查询、战报长图保存权限及你的数据控制权。",
+      "summary": "「靖康元年」核心单机玩法 100% 在设备本地离线运行，无需注册账号，不收集任何个人身份信息，无广告、无第三方统计 SDK、无跨应用追踪。仅在你主动使用一次性买断内购（StoreKit 2）、Apple Game Center、检查新版本（Apple iTunes Lookup）或保存青史战报长图至相册时，调用对应的 Apple 系统框架。",
       "sections": [
         {
-          "title": "1. 纯本地离线运行与端侧存储",
+          "title": "1. 本地离线运行与端侧存储",
           "paragraphs": [
-            "「靖康元年」的全部历史剧本、3D 东亚舆图、3D 活态城池与 3D 沙场引擎、手绘美术立绘及古风音频均内置于应用本地，无需网络连接即可完整游玩。",
-            "应用仅在设备本地沙盒目录（user://）中保存自动存档（jingkang_save.json）、三档手动存档（jingkang_slot_1.json 至 jingkang_slot_3.json）、多周目传国玉玺与历史评分记录（meta_seal.json）及音画/镜头/触觉偏好设置（settings.json）。开发者无法访问、收集或上传这些本地文件。"
+            "「靖康元年」的全部历史剧本、五分钟名战速通、3D 东亚舆图、3D 活态城池与 3D 沙场引擎、手绘美术立绘及古风音频均内置于应用本地，断网即可完整游玩。",
+            "应用仅在设备本地沙盒目录（user://）保存自动存档（jingkang_save.json）、三档手动存档（jingkang_slot_1.json 至 jingkang_slot_3.json）、传国玉玺与名战速通评级记录（meta_seal.json）、音画/镜头/图标偏好设置（settings.json）以及系统评价节流状态（review_prompt_state.json）。开发者不运行任何用户账号服务器，无法访问或读取上述本地文件。"
           ]
         },
         {
-          "title": "2. 零敏感设备权限与零追踪",
+          "title": "2. Apple 系统框架与可选联网功能",
           "paragraphs": [
-            "本应用不申请相机、麦克风、相册读取、精准或粗略定位、通讯录、日历、健康数据或蓝牙等任何敏感系统权限。",
-            "本应用不集成任何第三方广告网络、行为分析埋点或跨应用追踪框架（应用内置隐私清单声明 NSPrivacyTracking = false），绝不出售或向第三方共享你的个人数据。"
+            "StoreKit 2 一次性买断内购：应用提供非消耗型一次性买断项「天子御览版 Pro」（com.xiaohuwang.jingkang1126.pro.lifetime，无自动续费订阅）。全部支付、恢复购买与退款均由 Apple App Store 独家处理；Apple 可能通过标准 App Store 服务器通知与汇总销售报告向开发者提供不含用户支付方式与个人身份信息的交易状态。",
+            "Apple Game Center（可选）：如你已在设备登录 Apple Game Center，应用会向 Apple GameKit 同步单机历史高分与成就进度，并在你主动点击「青史排行」时展示系统排行榜；该服务受 Apple 隐私政策管辖。",
+            "版本更新查询（可选）：应用仅向 Apple 官方 iTunes Lookup 接口（https://itunes.apple.com/lookup?bundleId=com.xiaohuwang.jingkang1126）发起只读查询以对比线上最新版本号，不上传任何用户或设备标识符。"
           ]
         },
         {
-          "title": "3. App Store / TestFlight 分发与系统诊断",
+          "title": "3. 仅在主动操作时使用的系统权限与零追踪",
           "paragraphs": [
-            "本应用通过 Apple App Store 及 TestFlight 分发。与下载、安装、测试分发或后续可能产生的 App Store 交易及退款均由 Apple 独家处理，开发者不会接触你的 Apple 账户凭据或支付信息。",
-            "Apple 依据其隐私政策处理相关服务，并可能在你的设备诊断与用量设置允许的情况下，向开发者提供匿名汇总的崩溃日志及标准销售/下载汇总报告。详情请参阅 Apple 隐私政策：https://www.apple.com/legal/privacy/。",
-            "本隐私政策网页托管于 GitHub Pages，不含广告、统计脚本或我们设置的 Cookie；访问网页时的基础服务器日志由 GitHub 隐私声明管辖：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+            "相册仅写入权限（NSPhotoLibraryAddUsageDescription）：仅当你主动生成「大宋青史战报长图」并在系统分享面板中选择「存储图像」时，iOS 系统才会请求仅添加照片权限以保存战报图片；本应用永不读取你的相册内容。",
+            "本应用不申请相机、麦克风、定位、通讯录、日历、健康或蓝牙等权限，不集成第三方广告或追踪 SDK（NSPrivacyTracking = false），绝不出售或向第三方共享你的个人数据。"
           ]
         },
         {
-          "title": "4. 数据删除与联系我们",
+          "title": "4. 托管说明、数据删除与联系我们",
           "paragraphs": [
-            "你可随时在游戏内的「菜单 / 存档与礼乐」中覆写任意手动存档槽位，或通过卸载应用彻底清除设备上的全部本地存档、玉玺传承记录与偏好设置。",
-            "如对本隐私政策有任何疑问或需要技术支持，请通过技术支持网址 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明涉及「靖康元年」。"
+            "App Store、TestFlight、StoreKit 与 Game Center 服务受 Apple 隐私政策管辖：https://www.apple.com/legal/privacy/。本隐私政策页面托管于 GitHub Pages，不含广告或 Cookie，基础访问日志受 GitHub 隐私声明管辖：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。",
+            "你可随时在游戏内覆写存档，或卸载应用彻底清除全部本地存档与偏好设置。如对隐私政策有疑问或需要技术支持，请通过 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明「靖康元年」。"
           ]
         }
       ]
@@ -54,35 +54,36 @@
       "dateLabel": "Effective and updated",
       "developerLabel": "Developer",
       "supportLabel": "Support and privacy contact",
-      "intro": "This policy applies to the iOS and iPadOS offline historical strategy game 'Jingkang 1126' (靖康元年, Bundle ID: com.xiaohuwang.jingkang1126), developed by Wang xiaohu. Written strictly from the app's actual codebase and data flows, it explains on-device offline storage, zero tracking, and Apple distribution disclosures.",
-      "summary": "Jingkang 1126 is a 100% on-device offline single-player historical strategy game requiring no account or sign-in and connecting to no developer servers. All autosaves, manual save slots, multi-playthrough Imperial Seal records, and audio/camera/haptics preferences stay exclusively inside your device sandbox. Zero ads, zero analytics SDKs, and zero cross-app tracking.",
+      "intro": "This policy applies to the iOS and iPadOS single-player historical strategy game 'Jingkang 1126' (靖康元年, Bundle ID: com.xiaohuwang.jingkang1126), developed by Wang xiaohu. Written strictly from the app's actual codebase, it explains on-device storage, StoreKit 2 one-time buyout, optional Game Center, update checks, add-only photo saving for chronicle posters, and zero tracking.",
+      "summary": "Core gameplay in Jingkang 1126 runs 100% offline on your device with no developer account or custom backend servers, zero ads, zero third-party analytics SDKs, and zero cross-app tracking. Native Apple frameworks are invoked only when you purchase/restore the one-time Lifetime Pro unlock, use Game Center, check for App Store updates, or explicitly save a generated chronicle poster to Photos.",
       "sections": [
         {
-          "title": "1. 100% Offline Gameplay and On-Device Storage",
+          "title": "1. Offline Gameplay and On-Device Storage",
           "paragraphs": [
-            "All historical campaigns, 3D East Asia map, 3D living cities, 3D siege/field/naval battle engines, artwork, and audio are bundled locally inside the app and run completely offline.",
-            "The app stores only local files inside the app's device sandbox (user://): autosave (jingkang_save.json), three manual save slots (jingkang_slot_1.json through jingkang_slot_3.json), multi-playthrough Imperial Seal records (meta_seal.json), and audio/graphics/camera/haptics settings (settings.json). The developer cannot view, collect, or access these files."
+            "All historical campaigns, 5-minute battle challenges, 3D East Asia map, 3D living cities, 3D siege/field/naval engines, artwork, and audio are bundled locally inside the app and run offline.",
+            "The app stores local save and settings files exclusively inside your device sandbox (user://): autosave (jingkang_save.json), manual save slots 1–3, Imperial Seal and battle challenge records (meta_seal.json), audio/camera/app-icon preferences (settings.json), and local review prompt cooldown state (review_prompt_state.json). The developer cannot access these local files."
           ]
         },
         {
-          "title": "2. No Sensitive Device Permissions and Zero Tracking",
+          "title": "2. Apple Frameworks and Optional Online Features",
           "paragraphs": [
-            "The app does not request access to Camera, Microphone, Photo Library, Location, Contacts, Calendar, Health data, or Bluetooth.",
-            "The app embeds zero third-party ad networks, telemetry/analytics SDKs, or cross-app tracking frameworks (NSPrivacyTracking = false) and never sells or shares personal data."
+            "StoreKit 2 One-Time Purchase: The app offers a single non-consumable lifetime unlock ('Imperial Edition Pro', product ID com.xiaohuwang.jingkang1126.pro.lifetime; no auto-renewing subscriptions). All billing, restores, and refunds are processed solely by Apple. Apple may send standard App Store Server Notifications and aggregated sales reports to the developer without exposing your payment method or personal identity.",
+            "Apple Game Center (Optional): If you are signed in to Game Center on your device, the app syncs achievements and high scores with Apple GameKit and presents the native Game Center dashboard when you tap Leaderboards.",
+            "App Store Version Check (Optional): The app queries Apple's public iTunes Lookup endpoint (https://itunes.apple.com/lookup?bundleId=com.xiaohuwang.jingkang1126) solely to compare public version numbers. No personal or device identifiers are transmitted."
           ]
         },
         {
-          "title": "3. App Store / TestFlight Distribution and Diagnostics",
+          "title": "3. Add-Only Photo Permission and Zero Tracking",
           "paragraphs": [
-            "Distribution via Apple App Store and TestFlight is handled exclusively by Apple under Apple's Privacy Policy (https://www.apple.com/legal/privacy/). Apple may provide anonymized crash diagnostics (depending on your iOS settings) and aggregated store reports to the developer (Wang xiaohu).",
-            "This privacy policy page is hosted on GitHub Pages with no ads, analytics scripts, or cookies set by us. Standard web server logs are governed by GitHub's privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement."
+            "Photo Library Add-Only Permission (NSPhotoLibraryAddUsageDescription): Requested by iOS only when you generate a Chronicle Poster and explicitly choose 'Save Image' in the native Share Sheet. The app never reads or browses your photo library.",
+            "The app does not request Camera, Microphone, Location, Contacts, Calendar, Health, or Bluetooth permissions, embeds zero third-party ad or analytics SDKs (NSPrivacyTracking = false), and never sells or shares personal data."
           ]
         },
         {
-          "title": "4. Data Deletion and Contact",
+          "title": "4. Hosting, Data Deletion, and Contact",
           "paragraphs": [
-            "You can overwrite manual save slots in the in-game Menu at any time, or uninstall the app to permanently remove all local saves, Imperial Seal progress, and preferences from your device.",
-            "For privacy questions or technical support, please contact Wang xiaohu via https://ai-topic.cn and reference 'Jingkang 1126' (靖康元年)."
+            "App Store, TestFlight, StoreKit, and Game Center services are governed by Apple's Privacy Policy (https://www.apple.com/legal/privacy/). This page is hosted on GitHub Pages with no ads or cookies; server logs are governed by GitHub's privacy statement (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).",
+            "You can overwrite manual save slots in-game or uninstall the app to permanently remove all local data. For support or privacy inquiries, contact Wang xiaohu via https://ai-topic.cn and reference 'Jingkang 1126'."
           ]
         }
       ]
@@ -95,30 +96,31 @@
       "developerLabel": "開發者",
       "supportLabel": "技術支援與隱私聯繫",
       "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 單機歷史策略遊戲「靖康元年」（Bundle ID：com.xiaohuwang.jingkang1126），嚴格依據實際程式碼資料流撰寫。",
-      "summary": "「靖康元年」是一款 100% 純本機離線運行的單機歷史策略遊戲，無需註冊登入，亦無開發者伺服器。所有自動與手動存檔、傳國玉璽多周目傳承紀錄及音畫與觸覺設定均僅保存於裝置本機沙盒內。零廣告、零第三方分析 SDK、零跨 App 追蹤。",
+      "summary": "「靖康元年」核心玩法 100% 本機離線運行，無需註冊帳號、無廣告、無第三方統計 SDK、無跨 App 追蹤。僅在您主動使用一次性買斷內購（StoreKit 2）、Game Center、版本更新檢查或將青史戰報長圖存至相簿時呼叫對應 Apple 系統框架。",
       "sections": [
         {
-          "title": "1. 純本機離線運行與裝置端儲存",
+          "title": "1. 本機離線運行與裝置端儲存",
           "paragraphs": [
-            "遊戲全部歷史劇本、3D 輿圖與活態城池、3D 沙場引擎、美術立繪與古風音效均內建於本機。自動存檔（jingkang_save.json）、三檔手動存檔（jingkang_slot_1.json 至 jingkang_slot_3.json）、傳國玉璽紀錄（meta_seal.json）與音畫鏡頭偏好（settings.json）皆僅儲存於裝置本機沙盒中，開發者無法存取或上傳。"
+            "遊戲所有歷史劇本、五分鐘名戰、3D 輿圖與活態城池、3D 沙場引擎、美術立繪與古風音效均內建於本機。存檔、傳國玉璽紀錄與音畫圖示偏好皆僅儲存於裝置本機沙盒中，開發者無法存取。"
           ]
         },
         {
-          "title": "2. 零敏感權限與零追蹤",
+          "title": "2. Apple 系統框架（StoreKit 2、Game Center 與更新查詢）",
           "paragraphs": [
-            "本應用不請求相機、麥克風、相簿、定位、聯絡人或健康等任何敏感裝置權限，未整合第三方廣告或統計 SDK（NSPrivacyTracking = false），絕不出售或共享個人資料。"
+            "應用提供一次性買斷非消耗型內購「天子御覽版 Pro」（無自動續費訂閱），付款與退款由 Apple 獨家處理，並依標準向開發者提供交易通知與彙總銷售報表。",
+            "如您已登入 Game Center，應用將同步單機成就與高分排行；檢查更新僅向 Apple 官方 iTunes Lookup 查詢公開版本號，不傳送任何個人識別資訊。"
           ]
         },
         {
-          "title": "3. App Store / TestFlight 分發與網頁託管",
+          "title": "3. 相簿僅寫入權限與零追蹤",
           "paragraphs": [
-            "App Store 與 TestFlight 分發依 Apple 隱私權政策處理（https://www.apple.com/legal/privacy/）。本政策頁面託管於 GitHub Pages，伺服器日誌依 GitHub 隱私聲明管轄（https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement）。"
+            "僅當您主動生成青史戰報長圖並選擇「儲存影像」時，iOS 系統會請求相簿僅寫入權限（絕不讀取您的相簿）。本應用不整合第三方廣告或追蹤框架（NSPrivacyTracking = false）。"
           ]
         },
         {
           "title": "4. 資料刪除與聯絡方式",
           "paragraphs": [
-            "你可隨時於遊戲內覆寫存檔，或透過解除安裝應用徹底清除全部本機資料。如需技術支援，請至 https://ai-topic.cn 聯繫開發者 Wang xiaohu，並註明「靖康元年」。"
+            "App Store、StoreKit 與 Game Center 依 Apple 隱私權政策處理（https://www.apple.com/legal/privacy/）。您可透過解除安裝應用徹底清除全部本機資料；如需協助請至 https://ai-topic.cn 聯繫開發者 Wang xiaohu。"
           ]
         }
       ]
