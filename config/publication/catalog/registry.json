@@ -108,6 +108,12 @@
       "name": "炉火拓荒 · Hearthstead",
       "source": "content/mobile/apps/legal/privacy/6b4e9a2c71d8f305/policy.json",
       "publicPath": "documents/mobile/apps/legal/privacy/6b4e9a2c71d8f305"
+    },
+    {
+      "slug": "pixelparlor",
+      "name": "像素茶屋 · PixelParlor",
+      "source": "content/mobile/apps/legal/privacy/a3e8f1c94b2d7065/policy.json",
+      "publicPath": "documents/mobile/apps/legal/privacy/a3e8f1c94b2d7065"
     }
   ]
 }

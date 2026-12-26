@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "pixelparlor",
+  "effectiveDate": "2026-12-27",
+  "developer": "Wang xiaohu",
+  "supportUrl": "https://ai-topic.cn",
+  "defaultLanguage": "zh-Hans",
+  "languages": {
+    "zh-Hans": {
+      "label": "简体中文",
+      "appName": "像素茶屋",
+      "title": "隐私政策",
+      "dateLabel": "生效与更新日期",
+      "developerLabel": "开发者",
+      "supportLabel": "技术支持与隐私联系",
+      "intro": "本政策适用于 Wang xiaohu 提供的 iOS 与 iPadOS 像素游艺合集应用「像素茶屋」（PixelParlor，Bundle ID：com.xiaohuwang.pixelparlor）。本政策严格依据应用实际代码数据流撰写，如实说明本地存档、版本更新检测与零追踪原则。",
+      "summary": "「像素茶屋」是一款纯本地单机运行的复古像素小游戏合集与互动茶屋应用。无需注册账号或联网登录，不连接开发者服务器，无广告、无第三方统计分析 SDK、无跨应用追踪。你的游戏高分、茶屋金币、伙伴羁绊进度、剧场与谜题解锁记录及音效/震动偏好均仅保存在你的设备本地。",
+      "sections": [
+        {
+          "title": "1. 本地单机运行与设备端存档",
+          "paragraphs": [
+            "「像素茶屋」内置的全部 9 款 2D/3D 像素小游戏、像素美术资源、3D 模型与程序化合成音效均打包于本地安装包中，无需网络连接即可完整游玩。",
+            "应用仅通过系统本地 UserDefaults（隐私清单已声明原因码 CA92.1）在设备沙盒中保存你的各游戏最高分、游玩局数、虚拟茶屋金币、当前房间与驻场伙伴、羁绊等级与已读剧场记录、数织已解谜题、每日悬赏进度以及音乐/音效/震动开关偏好。开发者无法读取、收集或上传这些本地数据。"
+          ]
+        },
+        {
+          "title": "2. 轻量版本更新检测与系统评分接口",
+          "paragraphs": [
+            "为在有新版本上架时向你提供非阻塞更新提示，应用会按不超过每 24 小时一次的频率（或在你于设置页主动点击「检查更新」时）向 Apple 官方公开的 iTunes Lookup 接口查询当前应用线上版本号。该请求仅携带公开的 Bundle ID，不附带任何个人身份或设备追踪信息。",
+            "应用仅在合适的里程碑节点调用 Apple 原生 StoreKit 评价提示接口（AppStore.requestReview），相关交互完全由 Apple 系统处理。"
+          ]
+        },
+        {
+          "title": "3. 零敏感设备权限与零追踪",
+          "paragraphs": [
+            "本应用不申请相机、麦克风、相册、定位、通讯录、日历、健康数据或蓝牙等任何敏感系统权限。",
+            "本应用不集成任何第三方广告、统计埋点或跨应用追踪框架（应用内置 PrivacyInfo.xcprivacy 声明 NSPrivacyTracking = false），绝不收集、出售或向第三方共享你的个人数据。"
+          ]
+        },
+        {
+          "title": "4. Apple 平台分发与本页面托管",
+          "paragraphs": [
+            "应用的下载分发及你在 iOS 系统设置中主动开启的匿名崩溃诊断报告均由 Apple 依据其隐私政策处理：https://www.apple.com/legal/privacy/。",
+            "本隐私政策页面托管于 GitHub Pages，不植入任何广告或统计脚本，网页访问时的基础服务器日志由 GitHub 隐私声明管辖：https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement。"
+          ]
+        },
+        {
+          "title": "5. 数据清除与联系我们",
+          "paragraphs": [
+            "你可随时卸载应用以彻底清除设备上保存的全部本地存档与偏好设置。",
+            "如对本隐私政策有任何疑问或需要技术支持，请访问 https://ai-topic.cn 联系开发者 Wang xiaohu，并注明涉及「像素茶屋 / PixelParlor」。"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "label": "English",
+      "appName": "PixelParlor",
+      "title": "Privacy Policy",
+      "dateLabel": "Effective and updated",
+      "developerLabel": "Developer",
+      "supportLabel": "Support and privacy contact",
+      "intro": "This policy applies to the iOS and iPadOS retro pixel mini-game collection 'PixelParlor' (像素茶屋, Bundle ID: com.xiaohuwang.pixelparlor), developed by Wang xiaohu. It is written strictly from the app's actual codebase and data flows.",
+      "summary": "PixelParlor is a single-player retro pixel mini-game arcade and interactive parlor app. It requires no account or login, connects to no developer servers, and includes zero ads, zero third-party analytics SDKs, and zero cross-app tracking. All game scores, virtual parlor coins, companion bond progress, story unlocks, and audio/haptics settings remain strictly on your device.",
+      "sections": [
+        {
+          "title": "1. Local Gameplay and On-Device Storage",
+          "paragraphs": [
+            "All 9 bundled 2D and real-time pixelated 3D mini-games, pixel art assets, 3D models, and procedural audio run locally on your device without requiring an internet connection.",
+            "The app stores your high scores, play counts, virtual parlor coins, active room and companion selection, companion affinity progress, completed story episodes, solved nonogram puzzles, daily parlor quest state, and audio/haptics preferences locally in standard UserDefaults (declared with reason code CA92.1 in PrivacyInfo.xcprivacy). The developer cannot access or upload this data."
+          ]
+        },
+        {
+          "title": "2. Version Update Check and Native StoreKit Prompt",
+          "paragraphs": [
+            "At most once every 24 hours (or when you manually tap 'Check for Updates' in Settings), the app queries Apple's public iTunes Lookup endpoint using only the public Bundle ID to check whether a newer App Store version is available. No personal or device identifiers are transmitted.",
+            "The app uses Apple's native StoreKit review prompt (AppStore.requestReview) at gameplay milestones; all interactions are handled directly by Apple."
+          ]
+        },
+        {
+          "title": "3. No Sensitive Permissions and Zero Tracking",
+          "paragraphs": [
+            "PixelParlor does not request access to Camera, Microphone, Photos, Location, Contacts, Calendar, Health, or Bluetooth.",
+            "The app contains zero third-party ad networks, analytics SDKs, or cross-app tracking frameworks (NSPrivacyTracking = false) and never collects, sells, or shares personal data."
+          ]
+        },
+        {
+          "title": "4. Apple Platform Distribution and Policy Hosting",
+          "paragraphs": [
+            "App Store distribution and any anonymized crash diagnostics you opt into via iOS settings are governed by Apple's Privacy Policy: https://www.apple.com/legal/privacy/.",
+            "This privacy policy page is hosted on GitHub Pages without analytics or advertising scripts; standard web server access logs are governed by GitHub's privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement."
+          ]
+        },
+        {
+          "title": "5. Data Deletion and Contact",
+          "paragraphs": [
+            "You can permanently remove all locally stored game data at any time by uninstalling the app.",
+            "For privacy questions or support, please visit https://ai-topic.cn to contact Wang xiaohu and reference 'PixelParlor'."
+          ]
+        }
+      ]
+    },
+    "zh-Hant": {
+      "label": "繁體中文",
+      "appName": "像素茶屋",
+      "title": "隱私權政策",
+      "dateLabel": "生效與更新日期",
+      "developerLabel": "開發者",
+      "supportLabel": "技術支援與隱私聯繫",
+      "intro": "本政策適用於 Wang xiaohu 提供的 iOS 與 iPadOS 復古像素小遊戲合集「像素茶屋」（PixelParlor，Bundle ID：com.xiaohuwang.pixelparlor），嚴格依據實際程式碼資料流撰寫。",
+      "summary": "「像素茶屋」是一款純單機運作的復古像素游藝合集，無需註冊登入，不連線開發者伺服器，零廣告、零第三方統計 SDK、零跨 App 追蹤。所有高分紀錄、虛擬茶屋金幣、夥伴羈絆與偏好設定皆僅保存在裝置本機。",
+      "sections": [
+        {
+          "title": "1. 本機運作與裝置端存檔",
+          "paragraphs": [
+            "應用內建全部 9 款 2D/3D 像素小遊戲與素材皆可離線遊玩。僅透過系統 UserDefaults（隱私清單聲明 CA92.1）於裝置本機儲存高分、金幣、夥伴羈絆、已解謎題、已讀劇場及音效/震動設定，開發者無法讀取或上傳。"
+          ]
+        },
+        {
+          "title": "2. 版本更新檢查與零追蹤承諾",
+          "paragraphs": [
+            "應用最多每 24 小時（或手動點擊檢查更新時）向 Apple 官方公開 iTunes Lookup 介面查詢線上版本號，僅傳送公開 Bundle ID，不傳送個人資料。",
+            "本應用不申請相機、麥克風、相簿、定位、聯絡人或健康等敏感權限，不整合任何廣告或追蹤框架（NSPrivacyTracking = false）。"
+          ]
+        },
+        {
+          "title": "3. 資料刪除與聯繫方式",
+          "paragraphs": [
+            "移除應用程式即可徹底刪除裝置上的所有本機資料。若有疑問請透過 https://ai-topic.cn 聯繫開發者 Wang xiaohu（註明 PixelParlor）。"
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "label": "日本語",
+      "appName": "ピクセル茶屋",
+      "title": "プライバシーポリシー",
+      "dateLabel": "発効・更新日",
+      "developerLabel": "開発者",
+      "supportLabel": "サポートおよびお問い合わせ",
+      "intro": "本プライバシーポリシーは、Wang xiaohu が提供する iOS / iPadOS 向けレトロピクセルミニゲーム集「ピクセル茶屋」（PixelParlor、Bundle ID：com.xiaohuwang.pixelparlor）に適用されます。",
+      "summary": "「ピクセル茶屋」はアカウント登録やログイン不要で遊べるシングルプレイ専用ゲーム集です。開発者サーバーへの通信、広告、第三者アナリティクスSDK、クロスアプリ追跡は一切行わず、すべてのセーブデータと設定はお使いの端末内のみに保存されます。",
+      "sections": [
+        {
+          "title": "1. オフライン動作と端末内セーブデータ",
+          "paragraphs": [
+            "収録されている全9種の2D/3Dピクセルミニゲームおよび素材はすべてアプリ内に同梱されています。ハイスコア、ゲーム内コイン、パートナーとの絆レベル、解放済みストーリー、パズル進捗および音声/振動設定は端末の UserDefaults（CA92.1宣言済み）のみに保存され、開発者が取得することはありません。"
+          ]
+        },
+        {
+          "title": "2. バージョン確認およびゼロトラッキング",
+          "paragraphs": [
+            "新バージョン通知のため、最大24時間に1回（または設定画面の手動確認時）Apple公式の公開 iTunes Lookup API に公開 Bundle ID のみを問い合わせます。個人を特定する情報は送信されません。",
+            "カメラ、マイク、写真、位置情報、連絡先、ヘルスケア等の機密権限は一切要求せず、広告SDKや追跡フレームワークも組み込んでいません（NSPrivacyTracking = false）。"
+          ]
+        },
+        {
+          "title": "3. データ削除とお問い合わせ",
+          "paragraphs": [
+            "アプリを削除することで端末内のすべてのセーブデータを完全に消去できます。お問い合わせは https://ai-topic.cn まで「PixelParlor」と明記のうえご連絡ください。"
+          ]
+        }
+      ]
+    }
+  }
+}
